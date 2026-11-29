@@ -1,8 +1,8 @@
 {
   "available": true,
   "gemini": {
-    "ok": 20,
-    "fail": 10,
+    "ok": 17,
+    "fail": 13,
     "last_error": "HTTP 429"
   }
 }
