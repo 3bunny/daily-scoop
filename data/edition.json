@@ -1,128 +1,212 @@
 {
-  "built": "2026-12-13",
+  "built": "2026-12-14",
   "categories": [
     {
       "key": "business",
       "title": "Business",
       "articles": [
         {
-          "headline": "Could Pakistan’s Gwadar port offer Iran trade lifeline as US sanctions bite? - Al-Monitor",
-          "excerpt": "Could Pakistan’s Gwadar port offer Iran trade lifeline as US sanctions bite? Al-Monitor",
+          "headline": "Local Business Struck by Weekend Fire - WHTC",
+          "excerpt": "Local Business Struck by Weekend Fire WHTC",
           "levels": {
             "Beginner": {
-              "text": "Could Pakistan’s Gwadar port offer Iran trade lifeline as US sanctions bite? Al-Monitor",
+              "text": "Local Business Struck by Weekend Fire WHTC",
               "vocab": []
             },
             "Intermediate": {
-              "text": "Could Pakistan’s Gwadar port offer Iran trade lifeline as US sanctions bite? Al-Monitor",
+              "text": "Local Business Struck by Weekend Fire WHTC",
               "vocab": []
             },
             "Advanced": {
-              "text": "Could Pakistan’s Gwadar port offer Iran trade lifeline as US sanctions bite? Al-Monitor",
+              "text": "Local Business Struck by Weekend Fire WHTC",
               "vocab": []
             }
           },
           "questions": [],
-          "id": "a3d78bfaffa",
+          "id": "af253b5f40a",
           "source": "\"business OR company OR trade when:2d\" - Google News",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOcUZtQ21HR29zYmZNODNXTEl1STZXcHRJUFdtd1ozQTZnTnVpcS05TkpKU2ZFcGZtVUlydGZwWmJuR0QtNkxTNnBvTlgxeWVNNjJ4eFlONFhqZGc0bjRSUW5OV0JDLU5KOUV3bXhvNGoyYUJ3MWdFSWxDTTBDZVlDMkRnc0JFWGNidDJmcmNPNjYyczhUM1NtcFlrSkM0ejRITlFZN2xrb1htbWptNlhrVmNRMVhWSkU?oc=5",
-          "published": "2026-12-13T18:12:12+09:00",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE43ZE0wSF9QM3lOVnBpZDRMZGVWVXRzY2otVTZqUC1yV2hnSUtxTEhUTW5vNjlMd2xnbUVVZGs5VEhURkRYUWhUNUt3c1hUMFI0dXJhUEY1YmJIdVMtdURMSFdBT21LUWx4VGlVaHNfaU5xSGZU?oc=5",
+          "published": "2026-12-14T18:37:48+09:00",
           "category": "business"
         },
         {
-          "headline": "I spent 4 days in rural Louisiana to see what the AI boom means for small-town America - Business Insider",
-          "excerpt": "I spent 4 days in rural Louisiana to see what the AI boom means for small-town America Business Insider",
+          "headline": "Trump hosts G20 leaders as trade tensions and global divisions loom - Howl.Link",
+          "excerpt": "Trump hosts G20 leaders as trade tensions and global divisions loom Howl.Link",
           "levels": {
             "Beginner": {
-              "text": "I spent 4 days in rural Louisiana to see what the AI boom means for small-town America Business Insider",
+              "text": "Trump hosts G20 leaders as trade tensions and global divisions loom Howl.Link",
               "vocab": []
             },
             "Intermediate": {
-              "text": "I spent 4 days in rural Louisiana to see what the AI boom means for small-town America Business Insider",
+              "text": "Trump hosts G20 leaders as trade tensions and global divisions loom Howl.Link",
               "vocab": []
             },
             "Advanced": {
-              "text": "I spent 4 days in rural Louisiana to see what the AI boom means for small-town America Business Insider",
+              "text": "Trump hosts G20 leaders as trade tensions and global divisions loom Howl.Link",
               "vocab": []
             }
           },
           "questions": [],
-          "id": "ae700511f98",
+          "id": "a82f4e8deed",
           "source": "\"business OR company OR trade when:2d\" - Google News",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOM3BMSlZMMVVXbTMwMm5QSHF3SUw1TmY0ejlmYjZqYTlad2FGeVVDMG0wbjB5dWlVZ3hTNkRSZWhQZm5uVmhaVzh4VE1YSlZmcnU0Wm9tcmdjTjk3Vk95UDlZZ3ZUSk44b3hIaVVjQnpMRFhGMGJtSk5WeThjY1MySEcxWmhwb1U?oc=5",
-          "published": "2026-12-13T18:01:00+09:00",
+          "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBNT2xvZl9fQlNCSkZLdlJSQ2szbWsxZy1tM3Biemx4RzlUZmhpR3U0d3c5MHFYT29HTFFB?oc=5",
+          "published": "2026-12-14T18:36:01+09:00",
           "category": "business"
         },
         {
-          "headline": "UK and Denmark exploring youth mobility scheme to get round exclusion from EU deal",
-          "excerpt": "Young Britons face restrictions on studying in Denmark unless separate agreement is reached Plans to allow British and Danish young people t",
+          "headline": "What now for Asia's AI trade? Investors and governments have a rethink - Reuters",
+          "excerpt": "What now for Asia's AI trade? Investors and governments have a rethink Reuters",
           "levels": {
             "Beginner": {
-              "text": "Young Britons face restrictions on studying in Denmark unless separate agreement is reached Plans to allow British and Danish young people to travel, work or study in each other’s countries are to be discussed at talks between the UK and Denmark after the Scandinavian state was omitted from Andy Burnham’s recent reset with the EU . Under the current deal young Danes cannot come to the UK when the new youth experience scheme (YES) comes into force because of a special opt-out obtained by Denmark after the Maastricht treaty in 1992. Continue reading...",
+              "text": "What now for Asia's AI trade? Investors and governments have a rethink Reuters",
               "vocab": []
             },
             "Intermediate": {
-              "text": "Young Britons face restrictions on studying in Denmark unless separate agreement is reached Plans to allow British and Danish young people to travel, work or study in each other’s countries are to be discussed at talks between the UK and Denmark after the Scandinavian state was omitted from Andy Burnham’s recent reset with the EU . Under the current deal young Danes cannot come to the UK when the new youth experience scheme (YES) comes into force because of a special opt-out obtained by Denmark after the Maastricht treaty in 1992. Continue reading...",
+              "text": "What now for Asia's AI trade? Investors and governments have a rethink Reuters",
               "vocab": []
             },
             "Advanced": {
-              "text": "Young Britons face restrictions on studying in Denmark unless separate agreement is reached Plans to allow British and Danish young people to travel, work or study in each other’s countries are to be discussed at talks between the UK and Denmark after the Scandinavian state was omitted from Andy Burnham’s recent reset with the EU . Under the current deal young Danes cannot come to the UK when the new youth experience scheme (YES) comes into force because of a special opt-out obtained by Denmark after the Maastricht treaty in 1992. Continue reading...",
+              "text": "What now for Asia's AI trade? Investors and governments have a rethink Reuters",
               "vocab": []
             }
           },
           "questions": [],
-          "id": "a465d68158a",
-          "source": "Business | The Guardian",
-          "link": "https://www.theguardian.com/world/2026/dec/13/uk-and-denmark-exploring-youth-mobility-scheme-to-get-round-exclusion-from-eu-deal",
-          "published": "2026-12-13T17:40:09+09:00",
+          "id": "a57a1e72911",
+          "source": "\"business OR company OR trade when:2d\" - Google News",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9GN1pNTmNjY28zZERfX1JscUsyZk4yNThOdERWTl9oWkMtRmtxVWZJZ3JISmRkQzJ2U3JGTEk5d3haUktQdUxfNkdySkhxUnFvLTVudE9WcjZvMlNnVjZ6eHoxMzJPS05qODN2SWE0bDk5OVpVSmppeHlwaWMyUQ?oc=5",
+          "published": "2026-12-14T18:33:57+09:00",
           "category": "business"
         },
         {
-          "headline": "Business Front Page for Dec. 13, 2026 - The Spokesman-Review",
-          "excerpt": "Business Front Page for Dec. 13, 2026 The Spokesman-Review",
+          "headline": "Energy Drink Lawsuit Shows Company Used Paid Studies",
+          "excerpt": "A family sued a big energy drink company after their teenager's heart stopped, while the company used its own sponsored studies to fight back.",
           "levels": {
             "Beginner": {
-              "text": "Business Front Page for Dec. 13, 2026 The Spokesman-Review",
-              "vocab": []
+              "text": "A young teenager had a very serious medical problem. His heart stopped beating after he drank Monster energy drinks for a long time. His family was very sad and angry. They decided to take the company to court. They wanted people to know that the drink is dangerous.\n\nWhen the family started the lawsuit, the big company fought back. The company used many scientific studies. These studies said the drink is safe to drink. However, people found out that the company paid for these studies themselves. This means the studies might not be completely honest.\n\nEnergy drinks are very popular with young people all over the world. They have a lot of caffeine and sugar. They give people a lot of energy very quickly. But doctors say that drinking too much caffeine can be bad for the heart. Especially for teenagers whose bodies are still growing. The legal fight shows how big companies protect themselves when people get hurt.",
+              "vocab": [
+                {
+                  "word": "teenager",
+                  "definition": "A young person who is between 13 and 19 years old."
+                },
+                {
+                  "word": "lawsuit",
+                  "definition": "A problem that goes to a court of law to be decided by a judge."
+                },
+                {
+                  "word": "dangerous",
+                  "definition": "Able to cause harm or injury."
+                },
+                {
+                  "word": "scientific",
+                  "definition": "Relating to science or careful study."
+                },
+                {
+                  "word": "protect",
+                  "definition": "To keep someone or something safe from harm."
+                }
+              ]
             },
             "Intermediate": {
-              "text": "Business Front Page for Dec. 13, 2026 The Spokesman-Review",
-              "vocab": []
+              "text": "A troubling legal battle has brought new attention to the safety of popular energy drinks. The case involves a teenager whose heart suddenly stopped beating after he consumed Monster energy drinks for several years. Following this tragic medical event, the family filed a lawsuit against the beverage company. They argued that the high levels of caffeine and other ingredients in the drink caused the boy's severe health crisis.\n\nIn response to the legal action, Monster mounted a strong defense. To prove that their products are safe, the company presented numerous scientific studies to the court. However, an investigation revealed a major conflict of interest: the company had financially sponsored many of the very studies it was using to clear its name. Critics point out that industry-funded research often favors the company paying for it, raising serious ethical questions about how corporate safety claims are evaluated.\n\nThis case highlights the growing concerns among medical professionals regarding high-caffeine beverages. Energy drinks are marketed heavily toward teenagers and young adults, promising a quick boost in energy and alertness. Unfortunately, health experts warn that excessive caffeine consumption can lead to dangerous heart rhythms and other serious cardiovascular issues, particularly in young people. As the legal system examines these issues, the public is left wondering about the true safety of drinks that are consumed by millions of youth every day.",
+              "vocab": [
+                {
+                  "word": "consume",
+                  "definition": "To eat or drink something."
+                },
+                {
+                  "word": "beverage",
+                  "definition": "A drink of any kind."
+                },
+                {
+                  "word": "investigation",
+                  "definition": "A careful search or examination to discover facts."
+                },
+                {
+                  "word": "conflict of interest",
+                  "definition": "A situation where a person or organization has competing loyalties or personal interests."
+                },
+                {
+                  "word": "excessive",
+                  "definition": "More than is necessary, normal, or healthy."
+                },
+                {
+                  "word": "cardiovascular",
+                  "definition": "Relating to the heart and blood vessels."
+                }
+              ]
             },
             "Advanced": {
-              "text": "Business Front Page for Dec. 13, 2026 The Spokesman-Review",
-              "vocab": []
+              "text": "A compelling legal and ethical controversy has illuminated the contentious relationship between corporate accountability and public health, centering on the popular energy drink manufacturer Monster. The litigation was initiated by a family whose teenage son suffered a catastrophic cardiac arrest after years of consuming the brand's caffeinated beverages. Seeking accountability, the family alleged that the product's formulation and marketing contributed directly to the near-fatal medical emergency.\n\nIn its defense, the corporation vigorously contested the allegations, deploying a phalanx of scientific literature asserting the safety of its products. Nevertheless, investigative reporting exposed a profound ethical complication: the research deployed by the company to exonerate its beverages was largely financed by Monster itself. This revelation underscores a recurring structural issue in public health, where corporate-sponsored studies frequently produce outcomes favorable to the benefactor, thereby distorting the scientific consensus on consumer safety.\n\nThe widespread consumption of high-caffeine energy drinks by adolescents has long alarmed the medical community. While these beverages are aggressively marketed as harmless performance enhancers, toxicologists and cardiologists repeatedly caution that unregulated stimulants can precipitate severe arrhythmias and other acute cardiac pathologies, especially in developing bodies. This ongoing legal dispute not only scrutinizes the culpability of a specific manufacturer but also casts a harsh light on the broader implications of industry-funded science in regulatory and judicial proceedings.",
+              "vocab": [
+                {
+                  "word": "controversial",
+                  "definition": "Giving rise to public disagreement."
+                },
+                {
+                  "word": "litigation",
+                  "definition": "The process of taking legal action."
+                },
+                {
+                  "word": "exonerate",
+                  "definition": "To absolve someone from blame or fault."
+                },
+                {
+                  "word": "benefactor",
+                  "definition": "A person or organization that gives money or other help to a cause."
+                },
+                {
+                  "word": "consensus",
+                  "definition": "A general agreement among a group of people."
+                },
+                {
+                  "word": "precipitate",
+                  "definition": "To cause an event or situation, typically one that is bad or undesirable, to happen suddenly."
+                },
+                {
+                  "word": "culpability",
+                  "definition": "Responsibility for a fault or wrong; blame."
+                }
+              ]
             }
           },
-          "questions": [],
-          "id": "a30d7837d7f",
+          "questions": [
+            {
+              "q": "Why did the family file a lawsuit against the energy drink company?",
+              "a": "The family filed a lawsuit after their teenager's heart stopped beating following years of drinking Monster energy drinks."
+            },
+            {
+              "q": "What was problematic about the scientific studies the company used in court?",
+              "a": "The company had financially sponsored the studies itself, which raised questions about a conflict of interest and the reliability of the safety claims."
+            }
+          ],
+          "id": "a4dccd5ad1e",
           "source": "\"business OR company OR trade when:2d\" - Google News",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBTa3M0Mm9HV3lLeVlwY3FPejFrNEt3UXBJcEhpVEtyQjdzTWxoVVFPT0NkMkpBSWZMX25WX1JUeTk4alNCS1lVN2owX1p6ZzJYWkF6T1RDTXB2Q3hKQUlxOTN0Q2xRN0NL?oc=5",
-          "published": "2026-12-13T17:30:57+09:00",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPcEhWME1tU09pNTBMam5tYkw1LU03SjBCYmoyQjQ2MHF3WW04MEtZNzNfdEdZbjdjYnJwc0xGZ21BTkZwQnZJU3IxY3R5WFBva1dQVHFSYktJejFNRnlmZzZqc29iSG1UcUdCakNwUmZlcjhHbVRVVDZFMnp6N1lxb3lkcHRWeWRSNnFLVWpMcUE?oc=5",
+          "published": "2026-12-14T18:31:51+09:00",
           "category": "business"
         },
         {
-          "headline": "The Mirage of Chinese Trade Unionism - International Viewpoint",
-          "excerpt": "The Mirage of Chinese Trade Unionism International Viewpoint",
+          "headline": "Vietnam Approves $920 Million Trump Tower In Hanoi Ahead Of Trade Agreement With Trump - Forbes",
+          "excerpt": "Vietnam Approves $920 Million Trump Tower In Hanoi Ahead Of Trade Agreement With Trump Forbes",
           "levels": {
             "Beginner": {
-              "text": "The Mirage of Chinese Trade Unionism International Viewpoint",
+              "text": "Vietnam Approves $920 Million Trump Tower In Hanoi Ahead Of Trade Agreement With Trump Forbes",
               "vocab": []
             },
             "Intermediate": {
-              "text": "The Mirage of Chinese Trade Unionism International Viewpoint",
+              "text": "Vietnam Approves $920 Million Trump Tower In Hanoi Ahead Of Trade Agreement With Trump Forbes",
               "vocab": []
             },
             "Advanced": {
-              "text": "The Mirage of Chinese Trade Unionism International Viewpoint",
+              "text": "Vietnam Approves $920 Million Trump Tower In Hanoi Ahead Of Trade Agreement With Trump Forbes",
               "vocab": []
             }
           },
           "questions": [],
-          "id": "aa19a722b60",
+          "id": "a6f02cb0234",
           "source": "\"business OR company OR trade when:2d\" - Google News",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5tdE1lazZSUkYzUTlyYXZaQnc2bTc0eENlTlMwRGRCQW90V0N0YWlfdG43cm96bGhtcXVQQk1HNnNtUDFJamdHazFWSmVqYjFtdl9lRTNVZlg5OURtSExiODAwa0RDSVlYRE5uTW9LSG9HcFM5ano0eWNUQQ?oc=5",
-          "published": "2026-12-13T17:27:22+09:00",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOZGk1NHI4VW5aa040MExNbnBkRnFTWXVsbXd1Skktd0E5TkxqMzRGS1JDWHpyV1A1d3BBMW1SZlgyUHEyQUF2dURqdnlaS2JZZE5NQi1uZXlDRjkxTndVcXJMZktKTGZCZE9KNFVjT0FsSGlwcVRFbkFjVlRidW0tWlAySVRpT2pndUtoUUxIUm52Q0QzSmlwWjU1YTl0bjVmT3U0dzhNUHNGbXd1eUV4aG9ncC1yWkJtLURNTGRQM2pBQ3ZLZjVkeGYxMFlBNGw3X1JB?oc=5",
+          "published": "2026-12-14T18:31:50+09:00",
           "category": "business"
         }
       ]
@@ -132,123 +216,211 @@
       "title": "Economics",
       "articles": [
         {
-          "headline": "Little ‘festive cheer’ for borrowers facing back-to-back interest rate hikes - Yahoo Finance UK",
-          "excerpt": "Little ‘festive cheer’ for borrowers facing back-to-back interest rate hikes Yahoo Finance UK",
+          "headline": "Hezbollah supporters block central bank entrances in Beirut - Anadolu Ajansı",
+          "excerpt": "Hezbollah supporters block central bank entrances in Beirut Anadolu Ajansı",
           "levels": {
             "Beginner": {
-              "text": "Little ‘festive cheer’ for borrowers facing back-to-back interest rate hikes Yahoo Finance UK",
+              "text": "Hezbollah supporters block central bank entrances in Beirut Anadolu Ajansı",
               "vocab": []
             },
             "Intermediate": {
-              "text": "Little ‘festive cheer’ for borrowers facing back-to-back interest rate hikes Yahoo Finance UK",
+              "text": "Hezbollah supporters block central bank entrances in Beirut Anadolu Ajansı",
               "vocab": []
             },
             "Advanced": {
-              "text": "Little ‘festive cheer’ for borrowers facing back-to-back interest rate hikes Yahoo Finance UK",
+              "text": "Hezbollah supporters block central bank entrances in Beirut Anadolu Ajansı",
               "vocab": []
             }
           },
           "questions": [],
-          "id": "ac22f4382bf",
+          "id": "ad64005174b",
           "source": "\"economy OR inflation OR GDP OR central bank when:2d\" - Google News",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSWw0Nzh0UU1vOFNNWDNpTkcwQ1NaTnl1YmdPZWVvZUlIX3JXMFVsWEY4cU93UkZ5RVUteTE0OVFKVWRuLTY5N2phOWdOc2pSOHNvUjJRWmx5UHlLQzVUYXFrbDA4SENvY01BYm5SdDRZWl81TEh3YVB2YmJfNWtrYXZVaEYwUS1hdXd5LUx5VQ?oc=5",
-          "published": "2026-12-13T18:00:35+09:00",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRGEycHNOaWdYN2hrSXJTR2x2UVQ4eElrZndGYjh6N3JmbVFBaTlpdTlqb0JUNDU1SGF4Y202em1lYmY3b1QzZ3BGdk9DVzdYYmpETUhyc2kwcTRER29YTEtOWmVIUkhsclNMMEZpdzZUOTAwd2JBX195MUZIb3Zfc0hhdEFoTnNiRVhWS2JreTRLVW1YRkl5a2VMUlgtV1VYaDhhUVo1R2xXMlBWR0E?oc=5",
+          "published": "2026-12-14T18:43:34+09:00",
           "category": "economics"
         },
         {
-          "headline": "UK unveils financial market tokenisation roadmap, targets link to central bank money settlement system by 2028 - 디지털투데이",
-          "excerpt": "UK unveils financial market tokenisation roadmap, targets link to central bank money settlement system by 2028 디지털투데이",
+          "headline": "Will the Bank of England Raise Interest Rates to 4.25% This Week? - Morningstar",
+          "excerpt": "Will the Bank of England Raise Interest Rates to 4.25% This Week? Morningstar",
           "levels": {
             "Beginner": {
-              "text": "UK unveils financial market tokenisation roadmap, targets link to central bank money settlement system by 2028 디지털투데이",
+              "text": "Will the Bank of England Raise Interest Rates to 4.25% This Week? Morningstar",
               "vocab": []
             },
             "Intermediate": {
-              "text": "UK unveils financial market tokenisation roadmap, targets link to central bank money settlement system by 2028 디지털투데이",
+              "text": "Will the Bank of England Raise Interest Rates to 4.25% This Week? Morningstar",
               "vocab": []
             },
             "Advanced": {
-              "text": "UK unveils financial market tokenisation roadmap, targets link to central bank money settlement system by 2028 디지털투데이",
+              "text": "Will the Bank of England Raise Interest Rates to 4.25% This Week? Morningstar",
               "vocab": []
             }
           },
           "questions": [],
-          "id": "aa1d95cdff9",
+          "id": "a5f08360275",
           "source": "\"economy OR inflation OR GDP OR central bank when:2d\" - Google News",
-          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPWWpqbGtKQWlLSi1jOHQ0V21YQ0VldWtUNnphUnV1cWRYMHVWRWtteGRLZXFJS0pEYUdtZ0JESllsaEpuNUpVWGlkeVltSHA2czd0d1hhUGdnanhUbmxqRHY5cGZXR1RaUDFkQl9UbUVkc0FQMlBZRzEzdm9OcUNDS0JyLVBlWERRXzRDMlJmQjRLeEQyRTF6cEJ0eVRIVms5eDBwaV80Y2dldTlsRXExeTdoRmlFWmtYWGo1S3RuOTB0emhBQTQ5UnhOTHNidEVlbHNnV3FjVWxFWTY1ZHdVMXQ0anQ3ZGc?oc=5",
-          "published": "2026-12-13T17:50:34+09:00",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQW9pVm9CdTQya010TTRCbEI5MUpRcjRyV0t2TzR1YUJOckp0X0Jqel9qM0VoZFdzUVRVaVZraTV2QTVKc0FIVFVJX3JBbmF6SnFiT3NEUmJ1S0V3Q3c3eDhxUkwwVi1IRk5uSndua0dpWlEyTVdZV2RNVVh5bkNpcENFUEp0ZEp2ZVFlWUl3M2MwbXpaeXJCZ0hsb0lldw?oc=5",
+          "published": "2026-12-14T18:40:22+09:00",
           "category": "economics"
         },
         {
-          "headline": "Syrian central bank, Finance Ministry join Islamic finance body - سانا",
-          "excerpt": "Syrian central bank, Finance Ministry join Islamic finance body سانا",
+          "headline": "U.S. Stock Futures Rise Before Important Central Bank Meetings",
+          "excerpt": "Stock futures in the United States are going up as investors wait for big decisions from major banks this week.",
           "levels": {
             "Beginner": {
-              "text": "Syrian central bank, Finance Ministry join Islamic finance body سانا",
-              "vocab": []
+              "text": "Stock markets in the United States are starting the week in a positive way. On Monday morning, U.S. stock futures went up. People who invest money are getting ready for a very busy week. Many central banks around the world will talk about interest rates.\n\nAn interest rate is the cost of borrowing money. When central banks change these rates, it affects the whole economy. Higher rates can make it harder for people to buy houses or cars. Lower rates can make it easier to borrow money, but they might also make prices go up.\n\nWall Street is watching these meetings very closely. Investors want to know what the banks will do next. The decisions will help decide how the stock market performs in the coming months. Companies and regular people are waiting for the news. Everyone wants to see if interest rates will go down, stay the same, or go up.",
+              "vocab": [
+                {
+                  "word": "futures",
+                  "definition": "Financial contracts to buy or sell financial assets at a future date."
+                },
+                {
+                  "word": "invest",
+                  "definition": "To put money into something to try and make more money."
+                },
+                {
+                  "word": "interest rate",
+                  "definition": "The extra money you pay when you borrow money."
+                },
+                {
+                  "word": "economy",
+                  "definition": "The system of how money, goods, and services are made and used in a country."
+                },
+                {
+                  "word": "borrow",
+                  "definition": "To take money from someone with the promise to pay it back later."
+                }
+              ]
             },
             "Intermediate": {
-              "text": "Syrian central bank, Finance Ministry join Islamic finance body سانا",
-              "vocab": []
+              "text": "U.S. stock futures showed positive movement on Monday, pointing to a higher market opening as investors prepared for a critical week filled with monetary policy decisions. Financial markets globally are bracing themselves for several major central bank announcements regarding interest rates.\n\nThis week is exceptionally busy for global finance. Several influential central banks are scheduled to meet to discuss economic conditions and decide whether to adjust borrowing costs. These decisions carry immense weight for financial markets, as they influence everything from mortgage rates to corporate spending. Investors and traders are carefully analyzing recent economic data to guess what policymakers might do next.\n\nInflation has been a major concern for nations around the world over the past few years. Central banks have used higher interest rates to cool down rising prices. Now, market participants are eager to learn if inflation has slowed down enough for these institutions to consider lowering rates soon. Any surprise announcement regarding interest rates could cause sudden movements in stock prices. Consequently, Wall Street traders are remaining cautious while keeping a close eye on upcoming announcements from the Federal Reserve and other international monetary authorities.",
+              "vocab": [
+                {
+                  "word": "monetary policy",
+                  "definition": "The actions taken by a country's central bank to control the supply of money and interest rates."
+                },
+                {
+                  "word": "bracing",
+                  "definition": "Preparing oneself for something difficult or dangerous."
+                },
+                {
+                  "word": "immense",
+                  "definition": "Extremely large or great, especially in scale or degree."
+                },
+                {
+                  "word": "policymakers",
+                  "definition": "People who are responsible for making new laws or policies, such as central bank officials."
+                },
+                {
+                  "word": "participants",
+                  "definition": "People who take part in an activity or event, such as a market."
+                },
+                {
+                  "word": "cautious",
+                  "definition": "Being careful to avoid potential problems or dangers."
+                }
+              ]
             },
             "Advanced": {
-              "text": "Syrian central bank, Finance Ministry join Islamic finance body سانا",
-              "vocab": []
+              "text": "U.S. stock futures climbed during early trading hours, reflecting an optimistic sentiment on Wall Street as market participants braced for an exceptionally dense calendar of central bank decisions. Global financial markets are currently standing at a crossroads, awaiting crucial announcements that will likely dictate the trajectory of equities and bond yields for the remainder of the quarter.\n\nThe upcoming week features a slate of high-stakes meetings held by influential monetary authorities across the globe. Economists and institutional investors are scrutinizing every available economic indicator, attempting to anticipate whether central bankers will pivot toward monetary easing or maintain their restrictive stances to combat persistent inflationary pressures. The delicate balancing act of managing interest rates remains a paramount concern for policymakers who must temper economic growth without triggering a recession or letting consumer prices spiral out of control once again.\n\nFor months, financial markets have heavily scrutinized labor market reports and consumer price indices for clues regarding the timing of potential rate cuts. As liquidity dynamics shift and global trade conditions fluctuate, any deviation from consensus expectations during this week's central bank announcements could provoke heightened volatility across asset classes. Equity traders, currency speculators, and bondholders alike are adopting a wait-and-see posture, fully aware that the outcomes of these deliberations will profoundly shape the macroeconomic landscape in the near term.",
+              "vocab": [
+                {
+                  "word": "trajectory",
+                  "definition": "The patterned progression or development of something over a period of time."
+                },
+                {
+                  "word": "high-stakes",
+                  "definition": "Involving serious risks and great potential gains or losses."
+                },
+                {
+                  "word": "scrutinizing",
+                  "definition": "Examining or inspecting something closely and thoroughly."
+                },
+                {
+                  "word": "easing",
+                  "definition": "The reduction of strict monetary policies, often involving lower interest rates to stimulate the economy."
+                },
+                {
+                  "word": "paramount",
+                  "definition": "More important than anything else; supreme."
+                },
+                {
+                  "word": "liquidity",
+                  "definition": "The availability of liquid assets to a market or company, referring to how easily assets can be converted to cash."
+                },
+                {
+                  "word": "volatility",
+                  "definition": "Liability to change rapidly and unpredictably, especially for market prices."
+                },
+                {
+                  "word": "macroeconomic",
+                  "definition": "Relating to the branch of economics concerned with large-scale or general economic factors."
+                }
+              ]
             }
           },
-          "questions": [],
-          "id": "a07c15da031",
+          "questions": [
+            {
+              "q": "Why were U.S. stock futures rising?",
+              "a": "Investors were preparing for a busy week of important central bank rate decisions."
+            },
+            {
+              "q": "What major economic issue have central banks been trying to fight using interest rates over recent years?",
+              "a": "Inflation, or rising prices."
+            }
+          ],
+          "id": "a936d4d94f1",
           "source": "\"economy OR inflation OR GDP OR central bank when:2d\" - Google News",
-          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1HQmpjRUVFTGtQcGQ3ZXQ2bVdSSlNZNGpfZzVFSFVaUG5MTlp6QnV1Z2hhRWdpcjBOZ2ZST1hxZV9lVUVobFhLWUpjR0s?oc=5",
-          "published": "2026-12-13T16:22:35+09:00",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNb2JxVllTN0JQd0ItN0t3UkNtSmNfRFhrbnlubXNZMFlDRzlLbEFlMGt3QmlxaFc0ZWRVSzlUREhRRkZxT1J4MG9lSE5vcE9ybHZVRndoZkJCYmhrS0dxMUFDMGdKeVJNOC1sdmUwTV9mdHI3WndMbXRSaHdoczVpSmh1Nk04Z00wVUFuWm5fdWl0NU5JR25rLXd5UUxuNm0yQWU3N2haYU5xTGtMMmZqaA?oc=5",
+          "published": "2026-12-14T18:28:00+09:00",
           "category": "economics"
         },
         {
-          "headline": "'Everything seems to be three times dearer' - how to keep Christmas affordable",
-          "excerpt": "Charities say families with limited budgets are being creative and finding cheaper alternatives.",
+          "headline": "South Korea's Central Bank Buys 350kg of Physical Gold in First Purchase in 13 Years, Expanding Holdings Amid Price Slump - BigGo Finance",
+          "excerpt": "South Korea's Central Bank Buys 350kg of Physical Gold in First Purchase in 13 Years, Expanding Holdings Amid Price Slump BigGo Finance",
           "levels": {
             "Beginner": {
-              "text": "Charities say families with limited budgets are being creative and finding cheaper alternatives.",
+              "text": "South Korea's Central Bank Buys 350kg of Physical Gold in First Purchase in 13 Years, Expanding Holdings Amid Price Slump BigGo Finance",
               "vocab": []
             },
             "Intermediate": {
-              "text": "Charities say families with limited budgets are being creative and finding cheaper alternatives.",
+              "text": "South Korea's Central Bank Buys 350kg of Physical Gold in First Purchase in 13 Years, Expanding Holdings Amid Price Slump BigGo Finance",
               "vocab": []
             },
             "Advanced": {
-              "text": "Charities say families with limited budgets are being creative and finding cheaper alternatives.",
+              "text": "South Korea's Central Bank Buys 350kg of Physical Gold in First Purchase in 13 Years, Expanding Holdings Amid Price Slump BigGo Finance",
               "vocab": []
             }
           },
           "questions": [],
-          "id": "a6681513c99",
-          "source": "BBC News",
-          "link": "https://www.bbc.co.uk/news/articles/ckjwj413jdv5o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-13T16:12:23+09:00",
+          "id": "ad3d60252d9",
+          "source": "\"economy OR inflation OR GDP OR central bank when:2d\" - Google News",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5DZTI0UkxmTFZ0VTFBd1ZCektQYmFTbUVkZTlwd3VablBwTjFCVWJZU3JVS3VUemxYejg2SGtjVnRkR21YM2d5aG1rc3FVZnpURkc2Mmt6cDV5R1RsMi1ZUlBGNEJCT2g1T3FOV1dUbVBrSC1GVWc?oc=5",
+          "published": "2026-12-14T18:25:00+09:00",
           "category": "economics"
         },
         {
-          "headline": "Too few applying for £350 heating subsidy, says MP",
-          "excerpt": "Steffan Aquarone says Norfolk County Council needs to ensure more households receive the funding.",
+          "headline": "Pro-Hezbollah protesters block roads near Lebanon’s central bank - Al Jazeera",
+          "excerpt": "Pro-Hezbollah protesters block roads near Lebanon’s central bank Al Jazeera",
           "levels": {
             "Beginner": {
-              "text": "Steffan Aquarone says Norfolk County Council needs to ensure more households receive the funding.",
+              "text": "Pro-Hezbollah protesters block roads near Lebanon’s central bank Al Jazeera",
               "vocab": []
             },
             "Intermediate": {
-              "text": "Steffan Aquarone says Norfolk County Council needs to ensure more households receive the funding.",
+              "text": "Pro-Hezbollah protesters block roads near Lebanon’s central bank Al Jazeera",
               "vocab": []
             },
             "Advanced": {
-              "text": "Steffan Aquarone says Norfolk County Council needs to ensure more households receive the funding.",
+              "text": "Pro-Hezbollah protesters block roads near Lebanon’s central bank Al Jazeera",
               "vocab": []
             }
           },
           "questions": [],
-          "id": "aec2621b0a2",
-          "source": "BBC News",
-          "link": "https://www.bbc.co.uk/news/articles/cm2kl2xwp589o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-13T15:17:47+09:00",
+          "id": "aea00895d07",
+          "source": "\"economy OR inflation OR GDP OR central bank when:2d\" - Google News",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUFBsU1A0TU5mRjd1bF80a0tOTjN6ZmpMXzNFcXVoM05rMG81M1pUbVpyV3BkMGJGVWFpaU9UX3lpdHV1QzVsMGo0a0NGb1pQN2k4Q1VwVXI2OC02WlF2QTRBLU1ib2pMWHNORFJjSWNuaWFWemlXQmMzc0d2RXp5RlItTFRYT29xVTEtcGN0b3g2T1JIMjFJcjRURHFNQlRBU1VPNWZCbUPSAa4BQVVfeXFMTVhseXNSR3M1cnBiVlZqUF9ZQ1dBNUM1M2lQS3c1OWVpNGhHWjVkNU16R2JhaGFjZ0Z3cURhWktfVGtSZGcyRU0zYkJtSXh0aHUybGJRRS1zbVVFSWdSbUNUTHdreTBiNnB2TlNZV2R2RUE5T0QxR1VUcS10TXNpckhnMEVxX0ZTamQ0S2pOTm45azFuWl85NEt3VXNIV3ZBaVlDUWJwcENtVE9qc2RB?oc=5",
+          "published": "2026-12-14T18:21:03+09:00",
           "category": "economics"
         }
       ]
@@ -258,379 +430,295 @@
       "title": "Politics",
       "articles": [
         {
-          "headline": "Netanyahu Supporters Protest and Claim Election Theft in Israel",
-          "excerpt": "Supporters of Israeli leader Benjamin Netanyahu gathered for a large rally, claiming that the recent election was stolen from them.",
+          "headline": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+          "excerpt": "Dozens are believed to be trapped as the quake in Gansu collapsed buildings and homes.",
           "levels": {
             "Beginner": {
-              "text": "People in Israel are talking about a new protest. Supporters of Benjamin Netanyahu came together for a big rally. They shouted and held signs in the streets. These people believe that the last election was not fair. They are saying that the election was stolen.\n\nBenjamin Netanyahu is a very important leader in Israel. Many people like him and want him to lead the country. Recently, there were big changes in the government. A new group of leaders took power. Netanyahu's fans are very angry about this change.\n\nAt the rally, the crowd listened to speakers talk about politics. People wore special clothes and waved national flags. The police watched the crowd to keep everyone safe. There was a lot of noise and excitement. Protests like this show that people have very different ideas about the future of their country. The situation remains tense as political leaders try to solve these problems and keep the peace.",
+              "text": "Dozens are believed to be trapped as the quake in Gansu collapsed buildings and homes.",
+              "vocab": []
+            },
+            "Intermediate": {
+              "text": "Dozens are believed to be trapped as the quake in Gansu collapsed buildings and homes.",
+              "vocab": []
+            },
+            "Advanced": {
+              "text": "Dozens are believed to be trapped as the quake in Gansu collapsed buildings and homes.",
+              "vocab": []
+            }
+          },
+          "questions": [],
+          "id": "a19dc27642e",
+          "source": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-14T18:43:56+09:00",
+          "category": "politics"
+        },
+        {
+          "headline": "Britain won’t be ready for war by 2030, parliamentarians warn – UK politics live",
+          "excerpt": "Report outlines UK’s lack of preparedness as government accuses Russia of cyber-attack on energy sector in June Here is the Press Associatio",
+          "levels": {
+            "Beginner": {
+              "text": "Report outlines UK’s lack of preparedness as government accuses Russia of cyber-attack on energy sector in June Here is the Press Association’s summary of what today’s report from the All-Party Parliamentary Group on Rearmament says about the UK not being ready for war. In the case of war, the cross-party report warned the UK could not: -Defend its cities and bases from missile and drone attack. Continue reading...",
+              "vocab": []
+            },
+            "Intermediate": {
+              "text": "Report outlines UK’s lack of preparedness as government accuses Russia of cyber-attack on energy sector in June Here is the Press Association’s summary of what today’s report from the All-Party Parliamentary Group on Rearmament says about the UK not being ready for war. In the case of war, the cross-party report warned the UK could not: -Defend its cities and bases from missile and drone attack. Continue reading...",
+              "vocab": []
+            },
+            "Advanced": {
+              "text": "Report outlines UK’s lack of preparedness as government accuses Russia of cyber-attack on energy sector in June Here is the Press Association’s summary of what today’s report from the All-Party Parliamentary Group on Rearmament says about the UK not being ready for war. In the case of war, the cross-party report warned the UK could not: -Defend its cities and bases from missile and drone attack. Continue reading...",
+              "vocab": []
+            }
+          },
+          "questions": [],
+          "id": "a51766a7393",
+          "source": "Politics | The Guardian",
+          "link": "https://www.theguardian.com/politics/live/2026/dec/14/defense-report-nato-russia-cyber-attack-g20-burnham-labour-conservatives-latest-news-updates",
+          "published": "2026-12-14T18:38:32+09:00",
+          "category": "politics"
+        },
+        {
+          "headline": "New G20 geography puts South Caucasus and Central Asia in focus of global politics - Report.az",
+          "excerpt": "New G20 geography puts South Caucasus and Central Asia in focus of global politics Report.az",
+          "levels": {
+            "Beginner": {
+              "text": "New G20 geography puts South Caucasus and Central Asia in focus of global politics Report.az",
+              "vocab": []
+            },
+            "Intermediate": {
+              "text": "New G20 geography puts South Caucasus and Central Asia in focus of global politics Report.az",
+              "vocab": []
+            },
+            "Advanced": {
+              "text": "New G20 geography puts South Caucasus and Central Asia in focus of global politics Report.az",
+              "vocab": []
+            }
+          },
+          "questions": [],
+          "id": "ab930b43690",
+          "source": "\"world politics OR government OR election when:2d\" - Google News",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNY3FWbnFiM1JQZFM4blBPc1F2VXBmei1IdW05aFRsMU01WU5oS1ZKQW4yQTNMRmdDc3hzV2hPTktUS2wwM250d1NVdU9GaVl3bl9rZmwxMndGRGR3MjdZQ3VoR08yUTZWSldJWXFiU2NjZ0lENE82Y2FBNTFldFcwYTF6amF4MXAyRkFkbWhpUDdiNk1RWFE5WlAyZHpMTE15SFItTkJpd29FTVdBV2FULUhzaVplWGYwMlFOeA?oc=5",
+          "published": "2026-12-14T18:37:26+09:00",
+          "category": "politics"
+        },
+        {
+          "headline": "White House Holds Hearing on Federal Reserve Governor Lisa Cook",
+          "excerpt": "The White House is holding an unusual hearing today to investigate charges against Federal Reserve Governor Lisa Cook.",
+          "levels": {
+            "Beginner": {
+              "text": "Today, the White House is holding a special meeting. They are looking at charges against Lisa Cook. She is a leader at the Federal Reserve. The Federal Reserve is the main bank of the United States. President Donald Trump wants to change how the bank works. He wants to have more control over it. This meeting is a new step in his plan. Lisa Cook is a sitting governor. This means she has a job there right now. People from the White House will listen to the charges. They will decide what to happen next. Many people are watching this event. It is not normal for the White House to do this. The independence of the central bank is very important for the country. Experts say this situation could change the future of the bank. We will learn more after the meeting ends today.",
               "vocab": [
                 {
-                  "word": "rally",
-                  "definition": "A large public meeting for a political purpose."
+                  "word": "meeting",
+                  "definition": "an event where people come together to discuss things"
                 },
                 {
-                  "word": "stolen",
-                  "definition": "Taken away illegally or unfairly."
+                  "word": "bank",
+                  "definition": "a business or place that keeps and manages money"
+                },
+                {
+                  "word": "control",
+                  "definition": "the power to direct or manage something"
+                },
+                {
+                  "word": "plan",
+                  "definition": "a set of actions to achieve something"
+                },
+                {
+                  "word": "country",
+                  "definition": "a nation with its own government"
+                }
+              ]
+            },
+            "Intermediate": {
+              "text": "The White House is holding an unusual hearing today to examine charges brought against Lisa Cook, a sitting governor of the Federal Reserve. This development marks the latest push in President Donald Trump's ongoing effort to influence the nation's central bank and bend it to his will. The Federal Reserve is designed to operate independently from the political pressures of the White House and Congress. This independence helps protect the American economy from short-term political goals. However, President Trump has frequently criticized the central bank and its policies. By holding this public hearing to weigh accusations against a sitting Fed governor, the administration is taking a bold and controversial step. Critics argue that this action threatens the traditional separation between the executive branch and monetary policy. Supporters, on the other hand, believe the administration has a right to investigate officials and challenge the institution's direction. Lisa Cook, who was appointed to her position to help make important decisions about interest rates and the money supply, now finds herself at the center of a major political struggle. As the hearing unfolds today, economists, politicians, and financial markets will be watching closely to see what consequences this might have for the future governance and autonomy of the Federal Reserve.",
+              "vocab": [
+                {
+                  "word": "hearing",
+                  "definition": "an official meeting where people are asked questions and evidence is presented"
+                },
+                {
+                  "word": "independently",
+                  "definition": "acting alone without outside control or influence"
+                },
+                {
+                  "word": "economy",
+                  "definition": "the system of money, business, and trade in a country"
+                },
+                {
+                  "word": "controversial",
+                  "definition": "causing a lot of disagreement or public debate"
+                },
+                {
+                  "word": "threatens",
+                  "definition": "puts something at risk of harm or destruction"
+                },
+                {
+                  "word": "autonomy",
+                  "definition": "the right or condition of self-government and independence"
+                }
+              ]
+            },
+            "Advanced": {
+              "text": "In a move that underscores escalating tensions between the executive branch and the nation's central financial institution, the White House is convening an unprecedented hearing today to evaluate unspecified charges leveled against Federal Reserve Governor Lisa Cook. This high-stakes proceeding represents the latest aggressive maneuver in President Donald Trump's protracted campaign to subjugate monetary policy to presidential authority and reshape the Federal Reserve to align with his administration's economic agenda. Traditionally, the Federal Reserve has fiercely guarded its institutional independence, functioning as a quasi-autonomous entity insulated from partisan politics to ensure stability in interest rates, employment, and inflation. This insulation is widely considered foundational to maintaining global confidence in the United States dollar and the broader domestic economy. By staging a formal inquiry to weigh allegations against a sitting governor, the administration is challenging long-standing norms and constitutional understandings regarding the separation of powers between the presidency and the central bank. Legal scholars and financial experts have expressed profound concern over the implications of this proceeding, warning that it could establish a dangerous precedent that undermines the credibility and operational autonomy of the nation's monetary authorities. Conversely, allies of the president argue that executive oversight is both permissible and necessary to hold unelected bureaucrats accountable. Governor Cook, whose tenure involves formulating critical monetary policy alongside her colleagues on the Federal Reserve Board of Governors, now occupies the epicenter of a constitutional tug-of-war. As the administration proceeds with its inquiry, financial markets and policymakers worldwide are monitoring the situation with acute anxiety, cognizant that the outcome could fundamentally alter the governance framework of the world's most powerful central bank.",
+              "vocab": [
+                {
+                  "word": "underscores",
+                  "definition": "emphasizes or shows the importance of something"
+                },
+                {
+                  "word": "unprecedented",
+                  "definition": "never done or known before"
+                },
+                {
+                  "word": "protracted",
+                  "definition": "lasting for a long time or longer than expected"
+                },
+                {
+                  "word": "subjugate",
+                  "definition": "to bring under control or conquest; to make subservient"
+                },
+                {
+                  "word": "insulated",
+                  "definition": "protected from unpleasant influences or political pressure"
+                },
+                {
+                  "word": "implications",
+                  "definition": "the future effects or consequences of a decision or action"
+                },
+                {
+                  "word": "cognizant",
+                  "definition": "having knowledge or being aware of something"
+                }
+              ]
+            }
+          },
+          "questions": [
+            {
+              "q": "Who is the subject of the unusual White House hearing?",
+              "a": "Lisa Cook, a sitting governor of the Federal Reserve."
+            },
+            {
+              "q": "What broader institution is President Trump attempting to influence according to the article?",
+              "a": "The Federal Reserve, the nation's central bank."
+            }
+          ],
+          "id": "ac78d14ac58",
+          "source": "NPR Topics: Politics",
+          "link": "https://www.npr.org/2026/12/14/nx-s1-6073526/white-house-to-hold-hearing-on-charges-against-lisa-cook",
+          "published": "2026-12-14T18:18:59+09:00",
+          "category": "politics"
+        },
+        {
+          "headline": "Prime Minister Burnham Says He Will Confront Putin at G20",
+          "excerpt": "The prime minister announced he will demand an immediate ceasefire in Ukraine if the Russian president attends the G20 summit via video.",
+          "levels": {
+            "Beginner": {
+              "text": "The leader of the country has a strong message. His name is Prime Minister Burnham. He says he will speak to the Russian president. The president is Vladimir Putin. There is a big meeting soon. It is the G20 meeting. Many world leaders will go. Mr. Putin might come by video. If Mr. Putin joins the meeting, Mr. Burnham will talk to him. He will say one very important thing. He will ask for peace right now. He wants a ceasefire in Ukraine. A ceasefire means the fighting must stop. The war in Ukraine has lasted a long time. Many people are very sad about this. Mr. Burnham wants to help stop the war. He is not afraid to speak the truth. He will call out the Russian leader in front of everyone. People around the world will listen to his words. They hope the fighting will end soon. Peace is what most people want.",
+              "vocab": [
+                {
+                  "word": "ceasefire",
+                  "definition": "An agreement to stop fighting."
                 },
                 {
                   "word": "leader",
-                  "definition": "A person who is in charge of a group or country."
+                  "definition": "A person who is in charge of a country or group."
                 },
                 {
-                  "word": "angry",
-                  "definition": "Feeling or showing strong annoyance or displeasure."
+                  "word": "meeting",
+                  "definition": "When people come together to talk."
                 },
                 {
-                  "word": "crowd",
-                  "definition": "A large number of people gathered together in one place."
+                  "word": "president",
+                  "definition": "The elected head of a country."
+                },
+                {
+                  "word": "peace",
+                  "definition": "A time without war or fighting."
                 }
               ]
             },
             "Intermediate": {
-              "text": "Tensions have risen in Israel as supporters of former leader Benjamin Netanyahu organized a large street rally. During the demonstration, participants voiced their anger and claimed that the recent national election results were the result of a theft. The supporters argue that the political process was unfair and that their chosen leader was wrongfully removed from power.\n\nBenjamin Netanyahu has been a dominant figure in Israeli politics for many years, serving multiple terms as prime minister. However, a coalition of opposition parties recently managed to form a new government, pushing Netanyahu and his allies into the opposition. This political shift deeply divided the country, leaving many loyal citizens feeling frustrated and alienated.\n\nDuring the recent rally, passionate crowds gathered to listen to speeches and express solidarity with Netanyahu. Demonstrators waved Israeli flags and chanted slogans criticizing the current government. Law enforcement officers were present in significant numbers to monitor the situation and maintain public order. While political rallies are a normal part of a democratic society, claims that an election was stolen raise serious concerns about trust in democratic institutions. Political analysts note that such intense polarization could make future governance even more difficult as the nation tries to navigate these deep political divisions and find a path forward.",
+              "text": "Prime Minister Burnham has stated that he will directly challenge Russian President Vladimir Putin if the Russian leader participates in the upcoming G20 summit via video link. During a recent public announcement, the prime minister made his intentions very clear. He declared that he will use the international platform to demand an immediate and permanent ceasefire in Ukraine. The ongoing conflict has caused immense suffering and destruction across the region, drawing strong condemnation from Western nations. Mr. Burnham emphasized that world leaders must not ignore the situation. Instead, they need to confront Moscow directly about the violence. If Mr. Putin decides to address the summit remotely, the British leader plans to use his speaking time to push for peace and hold Russia accountable for its actions. While some international summits try to avoid direct confrontations, Mr. Burnham believes it is vital to speak out loudly against the invasion. Diplomatic efforts have struggled to find a lasting solution so far, but leaders hope that putting pressure on the Russian government might eventually lead to meaningful negotiations. The G20 brings together the world's major economies, making it a critical stage for discussing global crises. Observers are now watching closely to see how the Russian side will respond to these strong warnings from London.",
               "vocab": [
                 {
-                  "word": "demonstration",
-                  "definition": "A public meeting or march protesting against something or expressing a political view."
+                  "word": "challenge",
+                  "definition": "To invite someone to a contest or to question their actions."
                 },
                 {
-                  "word": "coalition",
-                  "definition": "An alliance for combined action, especially a temporary alliance of political parties."
+                  "word": "summit",
+                  "definition": "A meeting of heads of government."
                 },
                 {
-                  "word": "opposition",
-                  "definition": "The political parties that are not in power."
+                  "word": "conflict",
+                  "definition": "A serious disagreement or armed struggle."
                 },
                 {
-                  "word": "frustrated",
-                  "definition": "Feeling annoyed or upset because of inability to change or achieve something."
+                  "word": "condemnation",
+                  "definition": "Expression of very strong disapproval."
                 },
                 {
-                  "word": "solidarity",
-                  "definition": "Unity or agreement of feeling or action, especially among individuals with a common interest."
+                  "word": "remote",
+                  "definition": "Situated far from the main place, often accessed via technology."
                 },
                 {
-                  "word": "polarization",
-                  "definition": "Division into two sharply contrasting groups or sets of opinions or beliefs."
+                  "word": "accountable",
+                  "definition": "Required to explain one's actions or responsible for them."
                 }
               ]
             },
             "Advanced": {
-              "text": "A climate of political agitation has intensified in Israel following a sizable demonstration staged by loyalists of former Prime Minister Benjamin Netanyahu. Gathering in prominent public squares, the crowds levied serious accusations against the democratic process, vociferously claiming that the most recent national election constituted a systematic theft of power. These demonstrators contend that the electoral outcome was illegitimate and that their political champion was unjustly unseated by a fragmented yet opportunistic parliamentary coalition.\n\nNetanyahu, whose long-tenured dominance defined modern Israeli politics, found himself relegated to the opposition after a disparate alliance of ideological factions united to form a governing coalition. This transition of authority sent shockwaves through his base of supporters, many of whom view the current administration as a betrayal of the popular will. The recent rally served as a visceral manifestation of this discontent, characterized by fiery rhetoric, national iconography, and an impassioned defense of Netanyahu's political legacy.\n\nSecurity forces maintained a visible presence to preempt potential unrest, ensuring that the demonstration remained largely orderly despite the volatile atmosphere. Nevertheless, allegations that an election has been compromised—even when lacking substantive judicial backing—carry profound implications for civic trust. Political scientists frequently warn that eroding confidence in electoral integrity weakens the foundational pillars of representative democracy. As Israel navigates this precarious juncture, the stark societal divisions underscored by these protests suggest that forging national consensus will remain an arduous endeavor for the foreseeable future.",
+              "text": "In a resolute diplomatic stance, Prime Minister Burnham has asserted that he will forcefully confront Russian President Vladimir Putin should the latter participate in the forthcoming G20 summit via video conference. The British leader made it unequivocally clear that any direct interaction would be utilized to demand an immediate and unconditional cessation of hostilities in Ukraine. The protracted conflict, which has destabilized European security and precipitated a severe humanitarian crisis, remains a dominant fixture of international geopolitics. Mr. Burnham stressed that global leaders bear a profound responsibility to address the ongoing aggression rather than bypassing contentious issues during multilateral forums. Should Mr. Putin opt to address the summit remotely, the prime minister intends to seize the opportunity to articulate widespread international outrage and advocate vigorously for a viable peace process. This uncompromising posture underscores the persistent friction between Western democracies and Moscow. Although virtual attendance at such high-level summits often limits the scope for spontaneous diplomacy, leaders remain determined to leverage every available platform to exert pressure on the Kremlin. Analysts note that while diplomatic rhetoric rarely yields immediate policy shifts on the battlefield, maintaining a unified front at major economic forums like the G20 is crucial for isolating the Russian administration and sustaining global solidarity with Kyiv. As preparations for the summit intensify, international observers await confirmation of Mr. Putin's participation, anticipating a tense exchange that will test the diplomatic resolve of the world's leading economies.",
               "vocab": [
                 {
-                  "word": "agitation",
-                  "definition": "A campaign or protest by a group of people to arouse public concern or achieve a political goal."
+                  "word": "resolute",
+                  "definition": "Admirably purposeful, determined, and unwavering."
                 },
                 {
-                  "word": "vociferously",
-                  "definition": "In a way that expresses opinions or complaints loudly and forcefully."
+                  "word": "unequivocally",
+                  "definition": "In a way that leaves no doubt; clearly and unambiguously."
                 },
                 {
-                  "word": "illegitimate",
-                  "definition": "Not authorized by the law; not genuine or fair."
+                  "word": "cessation",
+                  "definition": "The end or a pause of a state of action."
                 },
                 {
-                  "word": "relegated",
-                  "definition": "Dismissed to an inferior rank or position."
+                  "word": "protracted",
+                  "definition": "Lasting for a long time or longer than expected or usual."
                 },
                 {
-                  "word": "visceral",
-                  "definition": "Relating to deep inward feelings rather than to the intellect."
+                  "word": "precipitated",
+                  "definition": "Caused an unexpected event or situation to happen suddenly."
                 },
                 {
-                  "word": "preempt",
-                  "definition": "To prevent something from happening by taking action first."
+                  "word": "contentious",
+                  "definition": "Causing or likely to cause an argument; controversial."
                 },
                 {
-                  "word": "precarious",
-                  "definition": "Not securely held or in position; dangerously likely to fall or collapse."
+                  "word": "uncompromising",
+                  "definition": "Unwilling to grant concessions or change one's position."
                 },
                 {
-                  "word": "arduous",
-                  "definition": "Involving or requiring strenuous effort; difficult and tiring."
+                  "word": "leverage",
+                  "definition": "Use something to maximum advantage."
                 }
               ]
             }
           },
           "questions": [
             {
-              "q": "What did Benjamin Netanyahu's supporters claim happened during the election?",
-              "a": "They claimed that the election was stolen and that the process was unfair."
+              "q": "What specific demand does Prime Minister Burnham plan to make if he meets Vladimir Putin at the G20?",
+              "a": "He plans to demand an immediate ceasefire in Ukraine."
             },
             {
-              "q": "How did Netanyahu transition from leading the government to the opposition?",
-              "a": "A coalition of opposition parties managed to form a new government, pushing Netanyahu and his allies out of power."
+              "q": "How is the Russian president expected to join the G20 summit, according to the report?",
+              "a": "Via video link or remotely."
             }
           ],
-          "id": "a8599963f50",
-          "source": "\"world politics OR government OR election when:2d\" - Google News",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNY3lyc3dIVUxaaUlBOWRweVQ4OG5ESnNFQjI1ZXJmalcxeUU5QU1DaXl5R2VmMURPQ0J6alNKNnJidnFYaHpVZUppQ1RkTkdHemxEdU1JRE1fYkxqcXE3bVNNd1RTZDZySnd4VTZPTV9mX1I0Wk5xT2NaY0x6cVZMSzhsbXFzbHVLWkNfam04ZDFzX1l1dFRhcWh6TGU4M2cxLUs0NWoxZTJpZw?oc=5",
-          "published": "2026-12-13T17:04:42+09:00",
-          "category": "politics"
-        },
-        {
-          "headline": "Chileans turn on far-right president who took power after election landslide - BreakingNews.ie",
-          "excerpt": "Chileans turn on far-right president who took power after election landslide BreakingNews.ie",
-          "levels": {
-            "Beginner": {
-              "text": "Chileans turn on far-right president who took power after election landslide BreakingNews.ie",
-              "vocab": []
-            },
-            "Intermediate": {
-              "text": "Chileans turn on far-right president who took power after election landslide BreakingNews.ie",
-              "vocab": []
-            },
-            "Advanced": {
-              "text": "Chileans turn on far-right president who took power after election landslide BreakingNews.ie",
-              "vocab": []
-            }
-          },
-          "questions": [],
-          "id": "a02220b9b8b",
-          "source": "\"world politics OR government OR election when:2d\" - Google News",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdWd1NWJienpubEpBaVFRYzBISE44RktySnZzRlItclpkbjlldm9DUktiY0oydEpCNzgxS09GODJncmdOaF9XU3B5bVYyUnVxWDg3Ry1mMXhjR0k5MjFPeVFvajVUck1sQTFWdG02TDYxbmJVRWdPbGN6VnVLdS03eXVjZXIydVFwdnZibUFGRjRDN2hEV0l0ZHd1YVo3WTFXbEh2OFQtMFZyRVJMc3FDUUpDbXJGbDR0cjlVS3hBMmdncVkx?oc=5",
-          "published": "2026-12-13T16:00:52+09:00",
-          "category": "politics"
-        },
-        {
-          "headline": "‘I feel such despair’: public sector pensions stopped without warning amid admin chaos",
-          "excerpt": "Former civil servants and teachers forced to live with no income or facing homelessness after transfer of schemes Retired civil servants Ros",
-          "levels": {
-            "Beginner": {
-              "text": "Former civil servants and teachers forced to live with no income or facing homelessness after transfer of schemes Retired civil servants Rosyln and Tony Lockhart say they have reached breaking point. The couple, both 75, have had no income since April last year, when their civil service pensions, worth a total of £2,000 a month, were stopped without warning. They say they did not receive letters asking them to confirm they were still alive. Their repeated attempts to get the pensions reinstated have been to no avail. Roslyn has had to cancel the carers for her husband, who has advanced Parkinson’s disease, and their weekly home help, because their savings are running out. They feel desperate. Continue reading...",
-              "vocab": []
-            },
-            "Intermediate": {
-              "text": "Former civil servants and teachers forced to live with no income or facing homelessness after transfer of schemes Retired civil servants Rosyln and Tony Lockhart say they have reached breaking point. The couple, both 75, have had no income since April last year, when their civil service pensions, worth a total of £2,000 a month, were stopped without warning. They say they did not receive letters asking them to confirm they were still alive. Their repeated attempts to get the pensions reinstated have been to no avail. Roslyn has had to cancel the carers for her husband, who has advanced Parkinson’s disease, and their weekly home help, because their savings are running out. They feel desperate. Continue reading...",
-              "vocab": []
-            },
-            "Advanced": {
-              "text": "Former civil servants and teachers forced to live with no income or facing homelessness after transfer of schemes Retired civil servants Rosyln and Tony Lockhart say they have reached breaking point. The couple, both 75, have had no income since April last year, when their civil service pensions, worth a total of £2,000 a month, were stopped without warning. They say they did not receive letters asking them to confirm they were still alive. Their repeated attempts to get the pensions reinstated have been to no avail. Roslyn has had to cancel the carers for her husband, who has advanced Parkinson’s disease, and their weekly home help, because their savings are running out. They feel desperate. Continue reading...",
-              "vocab": []
-            }
-          },
-          "questions": [],
-          "id": "ab6b9c06146",
-          "source": "Politics | The Guardian",
-          "link": "https://www.theguardian.com/politics/2026/dec/13/civil-service-teachers-pensions-schemes-admin-income-capita",
-          "published": "2026-12-13T16:00:00+09:00",
-          "category": "politics"
-        },
-        {
-          "headline": "Goldman Sachs Launches New Government Bond Fund in Europe",
-          "excerpt": "Financial giant Goldman Sachs introduces a new active UCITS exchange-traded fund focused on global government bonds for European investors.",
-          "levels": {
-            "Beginner": {
-              "text": "Goldman Sachs is a very big company for money and banking. Recently, the company started a new product. It is a special fund for government bonds. A government bond is like a loan to a country. The country takes the money and promises to pay it back later with a little extra money. This new fund buys many different bonds from governments all around the world. It is called an exchange-traded fund, or ETF. People can buy and sell parts of this fund on the stock market very easily. This specific fund is made for people in Europe. It uses euros and tries to protect the money from changes in currency values. Many investors like to buy bonds because they are generally safe. They want to grow their money safely over time. Goldman Sachs hopes many people will use this new financial product to help save and grow their wealth. The financial markets are always changing, and big banks like Goldman Sachs try to offer new choices to their customers every day.",
-              "vocab": [
-                {
-                  "word": "fund",
-                  "definition": "an amount of money collected for a specific purpose"
-                },
-                {
-                  "word": "loan",
-                  "definition": "money that is borrowed and expected to be paid back"
-                },
-                {
-                  "word": "market",
-                  "definition": "a place where things are bought and sold"
-                },
-                {
-                  "word": "safe",
-                  "definition": "not able to be hurt or lost easily"
-                },
-                {
-                  "word": "investor",
-                  "definition": "a person who puts money into something to make a profit"
-                }
-              ]
-            },
-            "Intermediate": {
-              "text": "Global financial giant Goldman Sachs has expanded its investment offerings with the introduction of a new financial instrument for European markets. The company has listed the Goldman Sachs Global Government Bond Active UCITS ETF AccumHedged EUR on TradingView and various European exchanges. This new fund allows institutional and individual investors to gain exposure to government debt from countries across the globe. Government bonds are typically viewed as a relatively secure asset class, making them popular among people who want to preserve their capital while earning steady returns. Unlike traditional mutual funds, this product is structured as an exchange-traded fund, meaning it can be traded throughout the day on public stock exchanges like individual stocks. Furthermore, the fund is actively managed, which means financial experts at Goldman Sachs will make decisions about which bonds to buy and sell to try and beat market averages. It is also hedged in euros, a feature designed to protect investors from unfavorable currency fluctuations between different countries. As global economic conditions continue to shift, central banks are adjusting interest rates, which directly impacts the value of government bonds. By launching this product, Goldman Sachs is providing a versatile tool for European investors looking to navigate current economic uncertainties. The fund represents a growing trend where large financial institutions offer complex, managed strategies in the accessible format of an ETF, combining professional oversight with the flexibility of daily trading on modern digital platforms.",
-              "vocab": [
-                {
-                  "word": "instrument",
-                  "definition": "a legal or financial document or tool"
-                },
-                {
-                  "word": "exposure",
-                  "definition": "the state of having no protection against risk"
-                },
-                {
-                  "word": "preserve",
-                  "definition": "to keep something safe from harm or loss"
-                },
-                {
-                  "word": "fluctuation",
-                  "definition": "an irregular rising and falling in number or amount"
-                },
-                {
-                  "word": "versatile",
-                  "definition": "able to adapt or be used for many different functions"
-                },
-                {
-                  "word": "oversight",
-                  "definition": "supervision or management of an activity"
-                }
-              ]
-            },
-            "Advanced": {
-              "text": "In a strategic maneuver reflecting the evolving demands of European capital markets, global banking titan Goldman Sachs has introduced a sophisticated new investment vehicle. The Goldman Sachs Global Government Bond Active UCITS ETF AccumHedged EUR has officially entered the trading ecosystem, appearing on major platforms such as TradingView. This launch underscores the financial sector's persistent pivot toward exchange-traded funds that combine the tactical advantages of active management with the structural efficiency and liquidity of modern ETF frameworks. Government bond portfolios have historically served as the cornerstone of conservative asset allocation, offering a counterbalance to the volatility inherent in equity markets. However, in an era defined by dynamic monetary policies, shifting central bank interest rates, and persistent macroeconomic uncertainty, traditional passive bond indexing often falls short of investor expectations. By deploying an actively managed strategy, Goldman Sachs aims to leverage the expertise of its portfolio managers to navigate yield curve fluctuations, credit risk differentials, and sovereign debt variances across international jurisdictions. Crucially, the fund is currency-hedged in euros, a mechanism engineered to mitigate the foreign exchange risk that typically plagues cross-border fixed-income investments. European investors frequently grapple with currency depreciation when exposure is unhedged, making this protective feature paramount for capital preservation. Furthermore, the UCITS designation ensures that the fund complies with stringent European regulatory standards, granting retail and institutional participants a high degree of transparency and consumer protection. As market participants continuously reassess their portfolios in response to global inflation trends and geopolitical tensions, the availability of granular, specialized debt instruments becomes increasingly vital. This rollout highlights how elite financial institutions persistently refine their product suites, bridging the gap between bespoke institutional strategies and the everyday accessibility demanded by contemporary retail investors through digital brokerage interfaces.",
-              "vocab": [
-                {
-                  "word": "maneuver",
-                  "definition": "a movement or series of moves requiring skill and care"
-                },
-                {
-                  "word": "underscores",
-                  "definition": "gives emphasis to or highlights something important"
-                },
-                {
-                  "word": "inherent",
-                  "definition": "existing in something as a permanent, essential attribute"
-                },
-                {
-                  "word": "mitigate",
-                  "definition": "to make less severe, serious, or painful"
-                },
-                {
-                  "word": "paramount",
-                  "definition": "more important than anything else; supreme"
-                },
-                {
-                  "word": "stringent",
-                  "definition": "strict, precise, and exacting in regulation or requirement"
-                },
-                {
-                  "word": "granular",
-                  "definition": "involving or characterized by a high level of detail"
-                }
-              ]
-            }
-          },
-          "questions": [
-            {
-              "q": "What type of financial product did Goldman Sachs launch for European investors?",
-              "a": "An active UCITS exchange-traded fund (ETF) focused on global government bonds."
-            },
-            {
-              "q": "What is the purpose of the euro hedging feature on this new fund?",
-              "a": "To protect investors from unfavorable currency fluctuations."
-            }
-          ],
-          "id": "a0780e993a2",
-          "source": "\"world politics OR government OR election when:2d\" - Google News",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9qbW9URmNrdmpaWjY3eE41b29hOWlmcDkxa3lsbkN1N2NmdldldlN1T01saHI2amtLRUpWMVZHaVpFYXcyRENVZUswbjZDWHRXeHlnZDdJUmlDeGxtMkxYaUl1MkhnQVpmTHRjRU9n?oc=5",
-          "published": "2026-12-13T15:59:41+09:00",
-          "category": "politics"
-        },
-        {
-          "headline": "Israeli Politician Ben-Gvir Hit by Water Cannon at Protest",
-          "excerpt": "Israeli politician Itamar Ben-Gvir was struck by a police water cannon during a demonstration against the new government.",
-          "levels": {
-            "Beginner": {
-              "text": "A big protest happened in Israel. People were very angry about the new government. They went to the streets to show their feelings. Many police officers were there to keep order. During the protest, something surprising happened. A well-known politician named Itamar Ben-Gvir was hit by a police water cannon. A water cannon is a machine that shoots very strong water. The police use it to push back big crowds when things get dangerous. People took pictures and videos of the event. It quickly became big news all over the country. Israel has a new government now, and many citizens have different opinions about it. Some people support the leaders, but other people are very unhappy. Protests are a normal way for people to show their voice. However, getting hit by water water cannon is very serious. Police are now looking at how the event happened to understand why Mr. Ben-Gvir was hit by the strong water.",
-              "vocab": [
-                {
-                  "word": "protest",
-                  "definition": "A public event where people gather to show they disagree with something."
-                },
-                {
-                  "word": "government",
-                  "definition": "The group of people who officially rule and manage a country."
-                },
-                {
-                  "word": "politician",
-                  "definition": "A person who has a job in politics, like an elected leader."
-                },
-                {
-                  "word": "police",
-                  "definition": "The people whose job is to keep order and make sure laws are followed."
-                },
-                {
-                  "word": "citizen",
-                  "definition": "A person who legally belongs to a specific country."
-                }
-              ]
-            },
-            "Intermediate": {
-              "text": "Tensions ran high in Israel recently as citizens gathered for a large public demonstration against the country's newly formed government. Demonstrations are common when political leadership changes, but this event quickly drew widespread attention due to a dramatic incident involving a high-profile figure. Itamar Ben-Gvir, a prominent Israeli politician, was struck by a police water cannon during the unrest. Security forces frequently deploy water cannons to manage unruly crowds and maintain public order during intense protests. While officers attempt to control the situation safely, accidents and conflicts can occur when large groups clash with law enforcement. The image of a major political figure being hit by the powerful stream of water circulated rapidly across news outlets and social media platforms. Supporters and critics alike reacted strongly to the footage, highlighting the deep political divisions currently present in the nation. As the country adjusts to its new administration, discussions regarding police tactics and the right to protest peacefully have intensified. Authorities are expected to review the security measures used during the demonstration to prevent similar incidents from happening at future gatherings.",
-              "vocab": [
-                {
-                  "word": "demonstration",
-                  "definition": "A public meeting or march protesting against something or expressing a political view."
-                },
-                {
-                  "word": "prominent",
-                  "definition": "Important, well-known, or famous."
-                },
-                {
-                  "word": "deploy",
-                  "definition": "To bring resources, such as police or equipment, into action."
-                },
-                {
-                  "word": "unruly",
-                  "definition": "Difficult to control or manage."
-                },
-                {
-                  "word": "division",
-                  "definition": "A disagreement that separates people into opposing groups."
-                },
-                {
-                  "word": "administration",
-                  "definition": "The group of people in charge of governing a country."
-                }
-              ]
-            },
-            "Advanced": {
-              "text": "Political polarization in Israel manifested dramatically during a recent street demonstration opposing the nation's newly established coalition government. Such protests underscore the profound ideological fractures characterizing contemporary Israeli society. Amid the escalating chaos and clashes between demonstrators and law enforcement, a startling incident occurred involving Itamar Ben-Gvir, a polarizing and prominent figure in Israeli politics. Mr. Ben-Gvir was struck directly by a high-pressure police water cannon deployed to disperse the unruly crowd. Law enforcement agencies routinely utilize water cannons as a crowd-control mechanism to restore public order when demonstrations breach legal boundaries or threaten public safety. However, the involvement of a major political personality in such a confrontation elevates the political stakes significantly. The episode immediately dominated domestic and international headlines, serving as a visceral symbol of the turbulent political climate accompanying the transition of power. Critics of the government viewed the incident through the lens of heavy-handed policing, whereas defenders emphasized the necessity of maintaining order amidst volatile civil unrest. As the new administration attempts to consolidate its authority, this episode has ignited broader debates concerning freedom of assembly, proportionality in police tactics, and the safety of political figures engaging with public demonstrations. Observers note that such friction is likely to persist as the government pursues its controversial policy agenda in the months ahead.",
-              "vocab": [
-                {
-                  "word": "polarization",
-                  "definition": "Division into two sharply contrasting groups or sets of opinions or beliefs."
-                },
-                {
-                  "word": "fracture",
-                  "definition": "A crack or split; in a social context, a deep division."
-                },
-                {
-                  "word": "disperse",
-                  "definition": "To distribute or spread over a wide area, or to cause a crowd to break up."
-                },
-                {
-                  "word": "visceral",
-                  "definition": "Relating to deep inward feelings rather than to intellect; deeply felt."
-                },
-                {
-                  "word": "volatile",
-                  "definition": "Liable to change rapidly and unpredictably, especially for the worse."
-                },
-                {
-                  "word": "consolidate",
-                  "definition": "To make something stronger or more secure."
-                },
-                {
-                  "word": "proportionality",
-                  "definition": "The quality of corresponding in size or amount to something else; often used in legal contexts regarding the use of force."
-                }
-              ]
-            }
-          },
-          "questions": [
-            {
-              "q": "Who was hit by the police water cannon during the protest?",
-              "a": "Itamar Ben-Gvir was hit by the police water cannon."
-            },
-            {
-              "q": "What was the reason for the protest in Israel?",
-              "a": "The protest was organized against Israel's newly formed government."
-            }
-          ],
-          "id": "a0e5e32127c",
-          "source": "\"world politics OR government OR election when:2d\" - Google News",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNHB3eUozTHJqLWhQVEp1NTFtQjVaUm1YT1JlT2w1dEtOb0t6a001M2hKcTBJVk9laldpaGx4RU5CZko5WnRxM216dGQtdy1sT1JVY2hfeDJENlViTVF5MTZNNDdZU0s1czY3a2Q2WEg2azFvM01xMEZDUlRyVDlNQ0c1eE9QeHV1MVRnaGN4MThhZHIxSm54eWNuM0t3U2FQRmtSOEh4MGdnUDF5Q0xVTmFJRk5ZTWM?oc=5",
-          "published": "2026-12-13T15:53:00+09:00",
+          "id": "a4602e1a3ce",
+          "source": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-14T18:15:49+09:00",
           "category": "politics"
         }
       ]
@@ -640,123 +728,123 @@
       "title": "Sports",
       "articles": [
         {
-          "headline": "Netflix deal for World Cup takes streaming services’ push into sports to new level - The Japan Times",
-          "excerpt": "Netflix deal for World Cup takes streaming services’ push into sports to new level The Japan Times",
+          "headline": "Vasseur resigns as Ferrari team boss",
+          "excerpt": "Frederic Vasseur resigns as Ferrari team principal with immediate effect.",
           "levels": {
             "Beginner": {
-              "text": "Netflix deal for World Cup takes streaming services’ push into sports to new level The Japan Times",
+              "text": "Frederic Vasseur resigns as Ferrari team principal with immediate effect.",
               "vocab": []
             },
             "Intermediate": {
-              "text": "Netflix deal for World Cup takes streaming services’ push into sports to new level The Japan Times",
+              "text": "Frederic Vasseur resigns as Ferrari team principal with immediate effect.",
               "vocab": []
             },
             "Advanced": {
-              "text": "Netflix deal for World Cup takes streaming services’ push into sports to new level The Japan Times",
+              "text": "Frederic Vasseur resigns as Ferrari team principal with immediate effect.",
               "vocab": []
             }
           },
           "questions": [],
-          "id": "a48203c8245",
-          "source": "\"sports when:2d\" - Google News",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPYmcza3g3bGpyOEgwRG9aLW9vRG82cWdLRXQ0dmt1Z09NQ193V2hrNHNPcVNLVF82RDE2dWd5YnF0b2hyOTZ6S2I4NUFyQVVlTzZBd3ZydndrSmhoUXJ6WGNWbFNrck1yVGZaUnlkbGJSSGNVV2l5aDM3aFhIWkticlJrSzZLakg0b0pBZ0tNQkg?oc=5",
-          "published": "2026-12-13T18:15:00+09:00",
-          "category": "sports"
-        },
-        {
-          "headline": "Premier League, WSL, Scottish League Cup final buildup and more – matchday live",
-          "excerpt": "⚽ Countdown to all Sunday’s live football action ⚽ Tables | Top scorers | Follow us on Instagram | Email us Time to hand over to Rob Smyth. ",
-          "levels": {
-            "Beginner": {
-              "text": "⚽ Countdown to all Sunday’s live football action ⚽ Tables | Top scorers | Follow us on Instagram | Email us Time to hand over to Rob Smyth. Another week, another VAR controversy for Manchester City to rage against. “They told me that both decisions were correct, their goal and our goal, at least,” Maresca said. “The problem is when they took time and the decision is wrong, that unfortunately happened already.” Continue reading...",
-              "vocab": []
-            },
-            "Intermediate": {
-              "text": "⚽ Countdown to all Sunday’s live football action ⚽ Tables | Top scorers | Follow us on Instagram | Email us Time to hand over to Rob Smyth. Another week, another VAR controversy for Manchester City to rage against. “They told me that both decisions were correct, their goal and our goal, at least,” Maresca said. “The problem is when they took time and the decision is wrong, that unfortunately happened already.” Continue reading...",
-              "vocab": []
-            },
-            "Advanced": {
-              "text": "⚽ Countdown to all Sunday’s live football action ⚽ Tables | Top scorers | Follow us on Instagram | Email us Time to hand over to Rob Smyth. Another week, another VAR controversy for Manchester City to rage against. “They told me that both decisions were correct, their goal and our goal, at least,” Maresca said. “The problem is when they took time and the decision is wrong, that unfortunately happened already.” Continue reading...",
-              "vocab": []
-            }
-          },
-          "questions": [],
-          "id": "a9fb75fde07",
-          "source": "Sport | The Guardian",
-          "link": "https://www.theguardian.com/football/live/2026/dec/13/premier-league-wsl-scottish-league-cup-final-buildup-and-more-football-matchday-live",
-          "published": "2026-12-13T18:08:56+09:00",
-          "category": "sports"
-        },
-        {
-          "headline": "Australia grind out draw in first Test with New Zealand",
-          "excerpt": "Australia captain Pat Cummins and wicketkeeper Alex Carey dig in against New Zealand, ensuring the home side come out of the first Test in P",
-          "levels": {
-            "Beginner": {
-              "text": "Australia captain Pat Cummins and wicketkeeper Alex Carey dig in against New Zealand, ensuring the home side come out of the first Test in Perth with a draw.",
-              "vocab": []
-            },
-            "Intermediate": {
-              "text": "Australia captain Pat Cummins and wicketkeeper Alex Carey dig in against New Zealand, ensuring the home side come out of the first Test in Perth with a draw.",
-              "vocab": []
-            },
-            "Advanced": {
-              "text": "Australia captain Pat Cummins and wicketkeeper Alex Carey dig in against New Zealand, ensuring the home side come out of the first Test in Perth with a draw.",
-              "vocab": []
-            }
-          },
-          "questions": [],
-          "id": "ad736ccd7e9",
+          "id": "a907fe83839",
           "source": "BBC Sport",
-          "link": "https://www.bbc.co.uk/sport/cricket/articles/cqdr1vr5eyk3o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-13T18:01:28+09:00",
+          "link": "https://www.bbc.co.uk/sport/formula1/articles/c6lywezvrrn8o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-14T18:40:34+09:00",
           "category": "sports"
         },
         {
-          "headline": "Man City 3-3 Chelsea: VAR takes centre stage in chaotic game at Etihad as Enzo Maresca denied victory against former side - Sky Sports",
-          "excerpt": "Man City 3-3 Chelsea: VAR takes centre stage in chaotic game at Etihad as Enzo Maresca denied victory against former side Sky Sports",
+          "headline": "Carse recalled and in contention for first Test",
+          "excerpt": "Brydon Carse is recalled to the England squad for the first time since an incident outside a Derby nightclub and is in contention to play in",
           "levels": {
             "Beginner": {
-              "text": "Man City 3-3 Chelsea: VAR takes centre stage in chaotic game at Etihad as Enzo Maresca denied victory against former side Sky Sports",
+              "text": "Brydon Carse is recalled to the England squad for the first time since an incident outside a Derby nightclub and is in contention to play in the Test series opener against South Africa.",
               "vocab": []
             },
             "Intermediate": {
-              "text": "Man City 3-3 Chelsea: VAR takes centre stage in chaotic game at Etihad as Enzo Maresca denied victory against former side Sky Sports",
+              "text": "Brydon Carse is recalled to the England squad for the first time since an incident outside a Derby nightclub and is in contention to play in the Test series opener against South Africa.",
               "vocab": []
             },
             "Advanced": {
-              "text": "Man City 3-3 Chelsea: VAR takes centre stage in chaotic game at Etihad as Enzo Maresca denied victory against former side Sky Sports",
+              "text": "Brydon Carse is recalled to the England squad for the first time since an incident outside a Derby nightclub and is in contention to play in the Test series opener against South Africa.",
               "vocab": []
             }
           },
           "questions": [],
-          "id": "ad5994f5bb3",
-          "source": "\"sports when:2d\" - Google News",
-          "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOSkJQa0haamVTQm1aQ203b0tXRnFrS2FodDB0YjN6c1czUGNDT1F5NWhYUU5qeWl4SmJ4aXBWaEgybDhaMXlPZndRR2RLREZRZ2FwRGxQcHROWHgxckttR2tkMkJxWU9wanlmVlY2WDhhV1hwdHNwZ01JSkZpZlFaQ0thMlRVWXRHejJkTmc4c3ctRkdjUy1JekpVR2NMVXl5bExQYU92WUpKaF9kcXFVRFBfMXNYUWY3Y2h1Umt5OTUzYWZwLWhFTjVEc2JnQmZ5SDFkS2FoMlB4cnMzVE52U1RoSFVZQXJVRVZJYm53Wk1HcHB2VzNkUWE3UF9GUQ?oc=5",
-          "published": "2026-12-13T17:51:25+09:00",
+          "id": "a7668d6928f",
+          "source": "BBC Sport",
+          "link": "https://www.bbc.co.uk/sport/cricket/articles/cw074l53g5plo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-14T18:32:22+09:00",
           "category": "sports"
         },
         {
-          "headline": "Australia draw with New Zealand in first men’s Test, day five – as it happened",
-          "excerpt": "Pat Cummins stood firm on the final day of the first Test to secure a draw for the hosts on a slow day Dean Kinsella is on the email. “Good ",
+          "headline": "Ferrari team principal Fred Vasseur steps down from role after four years",
+          "excerpt": "General manager leaves position after four years at helm Elkann: ‘I ‌would like ‌to thank ‌Fred for his dedication’ Ferrari have announced t",
           "levels": {
             "Beginner": {
-              "text": "Pat Cummins stood firm on the final day of the first Test to secure a draw for the hosts on a slow day Dean Kinsella is on the email. “Good morning from the west of Ireland. I’ve been loving this Test match. It’s brought me back to the cricket I first fell in love with 50 years ago. Realistically, a draw is by far the most likely result. And no harm in that. Its a four-Test series and that’s half the beauty of it. We’ve become too accustomed to life in 15-second snatches, let alone Warhol’s 15 minutes. Five day cricket is a balm against the continuous ever accelerating speed of our lives, akin to reading an actual book rather than watching an hour and a half synopsis of one.” 69th over: Australia 199-4 (Green 28, Inglis 11) Smith drops one short, but that holds no fear for a tall Western Australian. Green stands tall and thumps the pull through midwicket, beating a committed chase and dive on the rope to go for four. Still want to be careful, though: the bounce is becoming variable, as",
+              "text": "General manager leaves position after four years at helm Elkann: ‘I ‌would like ‌to thank ‌Fred for his dedication’ Ferrari have announced that team principal and general manager Fred Vasseur has resigned. “I ‌would like ‌to thank ‌Fred for his dedication and contribution over the ‌past four years at ​the helm of Scuderia Ferrari,” ⁠the Ferrari chair ​John Elkann ​said ​in a ​statement. More details soon … Continue reading...",
               "vocab": []
             },
             "Intermediate": {
-              "text": "Pat Cummins stood firm on the final day of the first Test to secure a draw for the hosts on a slow day Dean Kinsella is on the email. “Good morning from the west of Ireland. I’ve been loving this Test match. It’s brought me back to the cricket I first fell in love with 50 years ago. Realistically, a draw is by far the most likely result. And no harm in that. Its a four-Test series and that’s half the beauty of it. We’ve become too accustomed to life in 15-second snatches, let alone Warhol’s 15 minutes. Five day cricket is a balm against the continuous ever accelerating speed of our lives, akin to reading an actual book rather than watching an hour and a half synopsis of one.” 69th over: Australia 199-4 (Green 28, Inglis 11) Smith drops one short, but that holds no fear for a tall Western Australian. Green stands tall and thumps the pull through midwicket, beating a committed chase and dive on the rope to go for four. Still want to be careful, though: the bounce is becoming variable, as",
+              "text": "General manager leaves position after four years at helm Elkann: ‘I ‌would like ‌to thank ‌Fred for his dedication’ Ferrari have announced that team principal and general manager Fred Vasseur has resigned. “I ‌would like ‌to thank ‌Fred for his dedication and contribution over the ‌past four years at ​the helm of Scuderia Ferrari,” ⁠the Ferrari chair ​John Elkann ​said ​in a ​statement. More details soon … Continue reading...",
               "vocab": []
             },
             "Advanced": {
-              "text": "Pat Cummins stood firm on the final day of the first Test to secure a draw for the hosts on a slow day Dean Kinsella is on the email. “Good morning from the west of Ireland. I’ve been loving this Test match. It’s brought me back to the cricket I first fell in love with 50 years ago. Realistically, a draw is by far the most likely result. And no harm in that. Its a four-Test series and that’s half the beauty of it. We’ve become too accustomed to life in 15-second snatches, let alone Warhol’s 15 minutes. Five day cricket is a balm against the continuous ever accelerating speed of our lives, akin to reading an actual book rather than watching an hour and a half synopsis of one.” 69th over: Australia 199-4 (Green 28, Inglis 11) Smith drops one short, but that holds no fear for a tall Western Australian. Green stands tall and thumps the pull through midwicket, beating a committed chase and dive on the rope to go for four. Still want to be careful, though: the bounce is becoming variable, as",
+              "text": "General manager leaves position after four years at helm Elkann: ‘I ‌would like ‌to thank ‌Fred for his dedication’ Ferrari have announced that team principal and general manager Fred Vasseur has resigned. “I ‌would like ‌to thank ‌Fred for his dedication and contribution over the ‌past four years at ​the helm of Scuderia Ferrari,” ⁠the Ferrari chair ​John Elkann ​said ​in a ​statement. More details soon … Continue reading...",
               "vocab": []
             }
           },
           "questions": [],
-          "id": "af6ac2f5973",
+          "id": "abf973ddd18",
           "source": "Sport | The Guardian",
-          "link": "https://www.theguardian.com/sport/live/2026/dec/13/australia-v-new-zealand-first-test-day-five-cricket-optus-stadium-perth-live-updates",
-          "published": "2026-12-13T17:51:05+09:00",
+          "link": "https://www.theguardian.com/sport/2026/dec/14/ferrari-team-principal-fred-vasseur-steps-down",
+          "published": "2026-12-14T18:30:59+09:00",
+          "category": "sports"
+        },
+        {
+          "headline": "Alabama vs Cincinnati Prediction: Gasparilla Bowl - Yahoo Sports",
+          "excerpt": "Alabama vs Cincinnati Prediction: Gasparilla Bowl Yahoo Sports",
+          "levels": {
+            "Beginner": {
+              "text": "Alabama vs Cincinnati Prediction: Gasparilla Bowl Yahoo Sports",
+              "vocab": []
+            },
+            "Intermediate": {
+              "text": "Alabama vs Cincinnati Prediction: Gasparilla Bowl Yahoo Sports",
+              "vocab": []
+            },
+            "Advanced": {
+              "text": "Alabama vs Cincinnati Prediction: Gasparilla Bowl Yahoo Sports",
+              "vocab": []
+            }
+          },
+          "questions": [],
+          "id": "a212c23ea18",
+          "source": "\"sports when:2d\" - Google News",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOOGR5OERGN1M2QzBqWExsWTN1Q0E2UTlTUGRpaU9UeE55cDdXMXgtcjdITnkyYU83T2FOUkNKLWx6dVkwTXlJYnZ4UVZiSGl3U1RlY2d3NFFHV0JXOGhSY1RYX2lBQWFkeVdLTVRjUEcySW1tOVYwcEJlRlN0eWJ0Y04yUU5fR2Vod2l5RTF1c1YxOGJpMWtfZUYtMUhIRUYzZUJiczgtQXNoWDFDOEE?oc=5",
+          "published": "2026-12-14T18:20:54+09:00",
+          "category": "sports"
+        },
+        {
+          "headline": "Victor Wembanyama scored 46 on the Clippers tonight: … - Yahoo Sports",
+          "excerpt": "Victor Wembanyama scored 46 on the Clippers tonight: … Yahoo Sports",
+          "levels": {
+            "Beginner": {
+              "text": "Victor Wembanyama scored 46 on the Clippers tonight: … Yahoo Sports",
+              "vocab": []
+            },
+            "Intermediate": {
+              "text": "Victor Wembanyama scored 46 on the Clippers tonight: … Yahoo Sports",
+              "vocab": []
+            },
+            "Advanced": {
+              "text": "Victor Wembanyama scored 46 on the Clippers tonight: … Yahoo Sports",
+              "vocab": []
+            }
+          },
+          "questions": [],
+          "id": "ad16e6096fd",
+          "source": "\"sports when:2d\" - Google News",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPYVdNN3dkdTZSVmZUc1ZlTWlXMGhnRDBpeWV6YVA2S0VLMjQycGtIak9uQndMLTgyeWR4UzByRzBQcHdBQVBuSng5TlczWmxkQVhySmR6azRsT0pFblBkeHJDaDZKMGtfOEJSYVNnUEpDTHpEcU50OHBCN0VfQzlQQTJONml0V3V1NnZrZjRzTENFQWs?oc=5",
+          "published": "2026-12-14T18:18:48+09:00",
           "category": "sports"
         }
       ]
@@ -766,123 +854,207 @@
       "title": "Finance",
       "articles": [
         {
-          "headline": "Korean investors double down on leveraged ETFs as losses mount - KED Global",
-          "excerpt": "Korean investors double down on leveraged ETFs as losses mount KED Global",
+          "headline": "Why is Vanda Pharmaceuticals stock sliding today? - Investing.com",
+          "excerpt": "Why is Vanda Pharmaceuticals stock sliding today? Investing.com",
           "levels": {
             "Beginner": {
-              "text": "Korean investors double down on leveraged ETFs as losses mount KED Global",
+              "text": "Why is Vanda Pharmaceuticals stock sliding today? Investing.com",
               "vocab": []
             },
             "Intermediate": {
-              "text": "Korean investors double down on leveraged ETFs as losses mount KED Global",
+              "text": "Why is Vanda Pharmaceuticals stock sliding today? Investing.com",
               "vocab": []
             },
             "Advanced": {
-              "text": "Korean investors double down on leveraged ETFs as losses mount KED Global",
+              "text": "Why is Vanda Pharmaceuticals stock sliding today? Investing.com",
               "vocab": []
             }
           },
           "questions": [],
-          "id": "a0df943cb9e",
+          "id": "abc325f2927",
           "source": "\"stock market OR finance OR markets OR investing when:2d\" - Google News",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE52S3lTcHJwczdpWnlUUHEzSzF4UTF1akNBZE56Uks3SUxOaFBRTWpxekxKLW83eUJSdmVJR0s3Z2pQVS0xLUoyTWpCRnk3bkVFOWhxajRqQVhmSVYwcXJVT3ktb1MtTmFtZkRzRDdydXJWUzIzUXVzMGJn?oc=5",
-          "published": "2026-12-13T18:18:00+09:00",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPa2dCRXc1dnljWF9yRzktQ1NCODRLamlaa2NJMU9xenUtOFg4S2Z0MjJFMUxidDNWTVl3ZmxZZlBFejNFMm51SGs3MVNvT0xnbi12VkF0NUg3ck5kRGZ4MEd0WUF0UG1mWEpQOF9OUUlKbkJWVjU2Y0h6eWcwSk41WjBMN1l0ZTFia000akdpQmJtX0E1UkVDWGx4aWh4eDlacE1zdkVOd3JUX3U4MW9Z?oc=5",
+          "published": "2026-12-14T18:44:11+09:00",
           "category": "finance"
         },
         {
-          "headline": "MercadoLibre Stock Continues to Struggle. Here's How History Paves the Way for a Massive Rebound. - The Motley Fool",
-          "excerpt": "MercadoLibre Stock Continues to Struggle. Here's How History Paves the Way for a Massive Rebound. The Motley Fool",
+          "headline": "Why is Rhythm Pharmaceuticals stock surging today? - Investing.com",
+          "excerpt": "Why is Rhythm Pharmaceuticals stock surging today? Investing.com",
           "levels": {
             "Beginner": {
-              "text": "MercadoLibre Stock Continues to Struggle. Here's How History Paves the Way for a Massive Rebound. The Motley Fool",
+              "text": "Why is Rhythm Pharmaceuticals stock surging today? Investing.com",
               "vocab": []
             },
             "Intermediate": {
-              "text": "MercadoLibre Stock Continues to Struggle. Here's How History Paves the Way for a Massive Rebound. The Motley Fool",
+              "text": "Why is Rhythm Pharmaceuticals stock surging today? Investing.com",
               "vocab": []
             },
             "Advanced": {
-              "text": "MercadoLibre Stock Continues to Struggle. Here's How History Paves the Way for a Massive Rebound. The Motley Fool",
+              "text": "Why is Rhythm Pharmaceuticals stock surging today? Investing.com",
               "vocab": []
             }
           },
           "questions": [],
-          "id": "a36db1928fd",
+          "id": "adb5a069c39",
           "source": "\"stock market OR finance OR markets OR investing when:2d\" - Google News",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbm1NcXhYdXR4cnVkaVdFMHNoUDEtSXJ4eklPV0xpV2NlX3poTWRvNHpOWFBFeFRkR0M3eWpBb1pleFotenFKMzNkQ2ZxNTd0Q1FWcFFsS2o5MEZPcWo5djgySDc0cWtJc1hvVG1nazR3ZGJQd0hRNnZyUldTMTNQZnVpQ0RNNGNFcWtsbmJiMTBJU0paaUVUTk9jSEFCc3pwTFhyalBLdlprbmRwZmpXdUM0c0VhTktiUllFaUhxZjlfYm9KS2ZyTEUyMTZtSXAyWTRLTw?oc=5",
-          "published": "2026-12-13T18:06:02+09:00",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWldiT3RSaDJGVHRBQlB3b0hnNHgxQjV3ZVY0RkZHaVJaWWRSTkM3dTY2d1EzMy1jSURsbE80eUZmbXVCd3BSQW1OTncxbU9Lb09wdmRWV1A0WFZWQzNqaUdBTlV4bFpQV1pwekpOVkFZOFlvdGl1ZVJEWldDSnZjWW9Wd0VkNXZIaVNIR1Eyc0RTR1dMZUlfTVFwYTFURXd2eV9NTHowMmFJb2RQcDg4Zw?oc=5",
+          "published": "2026-12-14T18:43:49+09:00",
           "category": "finance"
         },
         {
-          "headline": "Dan Ives Says Tesla Investors Now Have to Judge the Stock on Its Own. Here's How to Do It. - The Motley Fool",
-          "excerpt": "Dan Ives Says Tesla Investors Now Have to Judge the Stock on Its Own. Here's How to Do It. The Motley Fool",
+          "headline": "UK Markets Brief: Another London Stock Market Exit, and a Crucial Week for Interest Rates - Morningstar",
+          "excerpt": "UK Markets Brief: Another London Stock Market Exit, and a Crucial Week for Interest Rates Morningstar",
           "levels": {
             "Beginner": {
-              "text": "Dan Ives Says Tesla Investors Now Have to Judge the Stock on Its Own. Here's How to Do It. The Motley Fool",
+              "text": "UK Markets Brief: Another London Stock Market Exit, and a Crucial Week for Interest Rates Morningstar",
               "vocab": []
             },
             "Intermediate": {
-              "text": "Dan Ives Says Tesla Investors Now Have to Judge the Stock on Its Own. Here's How to Do It. The Motley Fool",
+              "text": "UK Markets Brief: Another London Stock Market Exit, and a Crucial Week for Interest Rates Morningstar",
               "vocab": []
             },
             "Advanced": {
-              "text": "Dan Ives Says Tesla Investors Now Have to Judge the Stock on Its Own. Here's How to Do It. The Motley Fool",
+              "text": "UK Markets Brief: Another London Stock Market Exit, and a Crucial Week for Interest Rates Morningstar",
               "vocab": []
             }
           },
           "questions": [],
-          "id": "a605811119b",
+          "id": "aef2136ebac",
           "source": "\"stock market OR finance OR markets OR investing when:2d\" - Google News",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPdnVfTEN2T2tZamk3OXRITEZ2VERnZWJqU2Mzai1xU092dmsxVDlpMVBCbUhwR19YbzgyU2xzY1ZhOXVKVFl0S3BUOEJxWmtIaG9GLV96TFVHRmRVajNQRS01UWJ5YzRsc1R0OEVwUEFXaXVNbllxQkowN3ZiTnJsZFFENkNUYkI3TFlqT0l2M0RLcmRzdUJzY0pwekpIUTJZVnFVMGpMNl9pNXlZX2JhSGhqYTNxTHhicW9hb0tDamJaWEJ6Z3RaUUxObw?oc=5",
-          "published": "2026-12-13T17:41:02+09:00",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVUl0Qlc3QTlPbWNReUQ5TmlDZ00wTjM4cVVtbExtdjM5Vkc1dENPd0tEQnY4N3dnME8zWDRkc2pwWkdKUzBTNl9DRVd0Z2ZiVDNpLW9FbmlaZ0ZVVkQ1Mjlra0JjVWRXVV9JMWNKOWczc1hQMWVzV0Y0Q1BpblhnSDBlNllRdnJDOWhCNDBOMDF4anNXTGlsNVcwUW1yMmZiVVlRanV4TGV1YWRoaEpyMkdFTTdHYTJ4T01fazYtYw?oc=5",
+          "published": "2026-12-14T18:38:27+09:00",
           "category": "finance"
         },
         {
-          "headline": "Why 2027 Could Be a Breakout Year for Synopsys Stock - The Motley Fool",
-          "excerpt": "Why 2027 Could Be a Breakout Year for Synopsys Stock The Motley Fool",
+          "headline": "Oracle Reports Earnings and G20 Summit Begins",
+          "excerpt": "Global markets watch closely as technology giant Oracle prepares its financial report and world leaders gather for the annual G20 summit.",
           "levels": {
             "Beginner": {
-              "text": "Why 2027 Could Be a Breakout Year for Synopsys Stock The Motley Fool",
-              "vocab": []
+              "text": "Hello, students. Today we look at the big news in the business world. Many people are waiting for two big events. First, a very big technology company named Oracle will share its financial report. A financial report tells people how much money a company makes. Investors want to know if Oracle is doing well. Second, world leaders are meeting for a very important meeting called the G20 summit. The G20 is a group of big countries. Leaders talk about global money and trade at this meeting. When these big events happen, the stock market often changes. The stock market is where people buy and sell parts of companies. Investors and traders watch the news very carefully. They want to make good choices with their money. Both the Oracle report and the G20 summit are very important for the global economy today. Learning about these events helps you understand how the world works.",
+              "vocab": [
+                [
+                  "company",
+                  "A business that makes money by selling goods or services."
+                ],
+                [
+                  "report",
+                  "Information about how a business is doing."
+                ],
+                [
+                  "investor",
+                  "A person who puts money into a business to make more money."
+                ],
+                [
+                  "leader",
+                  "A person who is in charge of a country or group."
+                ],
+                [
+                  "market",
+                  "A place where people buy and sell things, like stocks."
+                ]
+              ]
             },
             "Intermediate": {
-              "text": "Why 2027 Could Be a Breakout Year for Synopsys Stock The Motley Fool",
-              "vocab": []
+              "text": "Financial markets around the world are paying close attention to two major events this week. First, the major software and technology company Oracle is preparing to release its latest quarterly earnings report. These reports provide a detailed look at a company's revenue, profits, and overall business health. Because Oracle is a leader in cloud computing and enterprise technology, Wall Street analysts and everyday investors will analyze the data very carefully to gauge the strength of the broader tech sector. Meanwhile, global policymakers and heads of state are gathering for the annual G20 summit. This high-profile diplomatic meeting brings together leaders from the world's largest economies to discuss pressing international issues, including global trade, economic growth, and financial stability. Decisions made at the G20 can have a massive impact on currency values, international trade policies, and investor confidence. Together, the Oracle earnings release and the G20 summit are creating a dynamic environment for traders. Market participants are adjusting their portfolios to prepare for potential price swings. Keeping track of these developments is essential for anyone trying to understand modern finance and global economics. As the week progresses, all eyes remain fixed on corporate boardrooms and international political stages alike.",
+              "vocab": [
+                [
+                  "earnings",
+                  "The amount of profit a company makes during a specific period."
+                ],
+                [
+                  "revenue",
+                  "The total amount of money a company brings in from its goods and services."
+                ],
+                [
+                  "analyst",
+                  "Someone whose job is to study financial data and make predictions."
+                ],
+                [
+                  "policymaker",
+                  "A person responsible for making new rules and laws for a government."
+                ],
+                [
+                  "stability",
+                  "The state of being steady and not changing in a dangerous way."
+                ],
+                [
+                  "portfolio",
+                  "A collection of investments held by a person or organization."
+                ]
+              ]
             },
             "Advanced": {
-              "text": "Why 2027 Could Be a Breakout Year for Synopsys Stock The Motley Fool",
-              "vocab": []
+              "text": "Global financial markets are currently navigating a period of heightened anticipation as stakeholders digest a convergence of critical corporate and geopolitical catalysts. Chief among these developments is the impending earnings release from Oracle, a bellwether in the enterprise technology and cloud infrastructure sectors. Financial analysts and institutional investors will scrutinize the corporate disclosures for definitive indicators regarding enterprise software demand, profit margins, and capital expenditure trends. Given Oracle's considerable market capitalization and its bellwether status within the technology ecosystem, its financial metrics often set the tone for broader sectoral sentiment. Concurrently, international policymakers are converging for the commencement of the annual G20 summit, a premier forum for international economic cooperation. This high-stakes gathering convenes leaders from the world's most industrialized and emerging economies to deliberate upon systemic financial stability, multilateral trade frameworks, and macroeconomic coordination. Resolutions and communiques emerging from the summit frequently influence currency exchange rates, commodity prices, and cross-border investment flows. The intersection of these corporate disclosures and macroeconomic summits underscores the intricate relationship between microeconomic enterprise performance and overarching geopolitical policy. Market participants must synthesize this multifaceted stream of information to rebalance their asset allocations and mitigate downside risks. Ultimately, the confluence of Oracle's financial disclosure and the G20 diplomatic deliberations exemplifies the perpetual volatility and interconnectedness inherent in modern global capital markets, where corporate strategy and international diplomacy continuously shape economic realities.",
+              "vocab": [
+                [
+                  "convergence",
+                  "The act of coming together from different directions to form a common result."
+                ],
+                [
+                  "catalyst",
+                  "An event or person that causes a great change."
+                ],
+                [
+                  "bellwether",
+                  "An indicator or predictor of future trends."
+                ],
+                [
+                  "scrutinize",
+                  "To examine or inspect very closely and thoroughly."
+                ],
+                [
+                  "concurrently",
+                  "Happening at the same time; simultaneously."
+                ],
+                [
+                  "multilateral",
+                  "Agreed upon or participated in by three or more parties, especially countries."
+                ],
+                [
+                  "confluence",
+                  "The merging of two or more things, such as events or ideas."
+                ]
+              ]
             }
           },
-          "questions": [],
-          "id": "ab40b3f314f",
+          "questions": [
+            {
+              "q": "What major technology company is preparing to release its financial report?",
+              "a": "Oracle"
+            },
+            {
+              "q": "What international meeting of world leaders is beginning to address global economic issues?",
+              "a": "The G20 summit"
+            }
+          ],
+          "id": "a91d81ca78f",
           "source": "\"stock market OR finance OR markets OR investing when:2d\" - Google News",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObUg2dFVpb3RmQ250akVYZzNEX1pkdy1xM24xUnVvRUx3MVEta0lfUFlLVlMzRVdmb3FpVG9CRmxrT2JQSTNVeTJjeWVoRHJQZ05wZkptaFNtMjB3d0JEbXpCYlpCZTRWQkxDb291bmtHNk1wNjV4SjdPdlRYM01sSEtYRkpxUTJic3JSeXdobzVpYUlz?oc=5",
-          "published": "2026-12-13T17:41:02+09:00",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNaHdIOHRRNlhBZDhJbU9CWHJZcFNzc1hvZDhPSG1LT3g0cFY2aXo5c1pIZFUtTnZGYllNcFY5bU83Y1VnLTczWU02TDFFcVhMRXRfcFdCSGxGVWxqdXBwTWtFU1JJaERhUERLdjhJUFB5dDRUaVpyN3ZXazFyM203djJ4aS01alp6VFFtOThaUFhkUQ?oc=5",
+          "published": "2026-12-14T18:37:16+09:00",
           "category": "finance"
         },
         {
-          "headline": "Why Barclays (LSE:BARC) Is Getting Attention Right Now - Yahoo Finance",
-          "excerpt": "Why Barclays (LSE:BARC) Is Getting Attention Right Now Yahoo Finance",
+          "headline": "Solaris Energy director AJ Teague buys $501k in stock - Investing.com",
+          "excerpt": "Solaris Energy director AJ Teague buys $501k in stock Investing.com",
           "levels": {
             "Beginner": {
-              "text": "Why Barclays (LSE:BARC) Is Getting Attention Right Now Yahoo Finance",
+              "text": "Solaris Energy director AJ Teague buys $501k in stock Investing.com",
               "vocab": []
             },
             "Intermediate": {
-              "text": "Why Barclays (LSE:BARC) Is Getting Attention Right Now Yahoo Finance",
+              "text": "Solaris Energy director AJ Teague buys $501k in stock Investing.com",
               "vocab": []
             },
             "Advanced": {
-              "text": "Why Barclays (LSE:BARC) Is Getting Attention Right Now Yahoo Finance",
+              "text": "Solaris Energy director AJ Teague buys $501k in stock Investing.com",
               "vocab": []
             }
           },
           "questions": [],
-          "id": "aceb55eada5",
+          "id": "a7751fd1e83",
           "source": "\"stock market OR finance OR markets OR investing when:2d\" - Google News",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNV21ON0lNYnBUWnQ5WVBuYzBpajdEUXk5dE0tMEVJUWVpeHRYQVplaVNzV1M3N1pwM2tKWWpETFVMOVRKNVFRVllSV0M0UDVEWUU4WEdUOWRIWWhCekd1emUyRGpYc1ZKOVdzUlJiLWRRVVVwbmxNOExYX3pWUVdDNkEtSmdQWTV4MXpXSlBLbHYzRXlVZE1FcS13?oc=5",
-          "published": "2026-12-13T17:08:55+09:00",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeDByR29zZU5LZjVRdEs0SDB4U3dmeUFCLXlWOFB6UjJfV0I2OGZqOE1OQ29XaS1BWFo5UlEwN2E3MEFDWlFBWVkyRlpJb2R0U2RHMFFLbURrMko5cDVWOGJoblpQM29kVEJubURwckdCa09sejE4NnlSeGcwSTVRelN2Ukh5NU94dU93QkhXeUZwY2N2RmZKbWxDa0NTX2JOMXZmOFR4SWJ2M01lN3FWM3RtYl9idU5r?oc=5",
+          "published": "2026-12-14T18:28:28+09:00",
           "category": "finance"
         }
       ]
@@ -892,295 +1064,123 @@
       "title": "Entertainment",
       "articles": [
         {
-          "headline": "Jakob Bro Hosts Loveland Music Festival",
-          "excerpt": "Famous jazz musician Jakob Bro recently hosted the second and third days of the exciting Loveland Music Festival.",
+          "headline": "Parents, students push for separate music spaces at Sequim High School - Peninsula Daily News",
+          "excerpt": "Parents, students push for separate music spaces at Sequim High School Peninsula Daily News",
           "levels": {
             "Beginner": {
-              "text": "Music lovers had a great time this weekend. A famous jazz musician named Jakob Bro held a big music event. It was called the Loveland Music Festival. Many people came to listen to wonderful songs. This report talks about the second and third days of the festival. On these days, many talented artists played music on the stage. The sounds were very relaxing and beautiful. Fans sat together and enjoyed the wonderful atmosphere. Jakob Bro is well known for his special guitar playing. He invited other great musicians to join him. Everyone clapped and cheered for the performers. Music can bring people close together, and this festival did just that. The weather was nice, and the food stands were busy. Families and friends made happy memories. The event ended with a very quiet and sweet melody. People are already waiting for the next festival next year. It was truly a special weekend for everyone in the city who loves good music.",
-              "vocab": [
-                {
-                  "word": "musician",
-                  "definition": "a person who plays a musical instrument"
-                },
-                {
-                  "word": "festival",
-                  "definition": "a special day or period of celebration with events and performances"
-                },
-                {
-                  "word": "stage",
-                  "definition": "a raised floor where performers stand in a theater or hall"
-                },
-                {
-                  "word": "audience",
-                  "definition": "the people who sit and watch a performance"
-                },
-                {
-                  "word": "melody",
-                  "definition": "a sequence of single notes that is musically satisfying"
-                }
-              ]
-            },
-            "Intermediate": {
-              "text": "Music fans gathered for a wonderful weekend as the Loveland Music Festival continued with its second and third days. The popular event was organized by the well-known jazz guitarist and composer Jakob Bro. Known for his unique and atmospheric style of music, Bro brought together many talented artists to perform for enthusiastic crowds. Over the course of the two days, attendees enjoyed a wide variety of musical performances. The concerts took place in a beautiful setting that matched the calm and reflective mood of the music. Jakob Bro has spent many years creating his own special sound, which mixes modern jazz with traditional elements. Fans from different places traveled just to hear him and his guests play live. The atmosphere at the festival was warm and welcoming, allowing people to relax and fully appreciate the art. Musicians played instruments like the saxophone, drums, and bass, creating rich and beautiful harmonies. Many critics praised the choice of artists and the smooth organization of the event. As the final notes of the festival faded away, the happy audience gave the performers a long and loud round of applause. Events like the Loveland Music Festival show how much people love live music and how it can bring communities together. Organizers and fans alike are already looking forward to the next edition of this wonderful musical gathering.",
-              "vocab": [
-                {
-                  "word": "composer",
-                  "definition": "a person who writes music"
-                },
-                {
-                  "word": "enthusiastic",
-                  "definition": "showing intense and eager enjoyment or approval"
-                },
-                {
-                  "word": "attendee",
-                  "definition": "a person who attends a gathering or event"
-                },
-                {
-                  "word": "reflective",
-                  "definition": "relating to or characterized by deep thought or calm consideration"
-                },
-                {
-                  "word": "harmony",
-                  "definition": "the combination of simultaneously sounded musical notes to produce a pleasing effect"
-                },
-                {
-                  "word": "critic",
-                  "definition": "a person who expresses opinions about the merits of books or performances"
-                }
-              ]
-            },
-            "Advanced": {
-              "text": "The contemporary jazz world recently turned its attention toward Denmark as the Loveland Music Festival successfully concluded its second and third days of performances. Spearheaded by the acclaimed Danish jazz guitarist and composer Jakob Bro, the festival once again showcased his distinctive aesthetic, which marries sparse, atmospheric textures with deep melodic resonance. Bro, whose prolific career has included collaborations with numerous jazz legends, curated a lineup that captivated audiences with its profound artistic depth. Set against a backdrop conducive to contemplative listening, the weekend's events featured an array of stellar musicians who pushed the boundaries of modern improvised music. The performances on days two and three highlighted Bro's signature approach to composition—one that often strips away unnecessary ornamentation to focus on pure, evocative tone and collective interaction. Attendees experienced a masterclass in sonic restraint and nuance, as guitar lines blended seamlessly with subtle percussion and ambient instrumentation. Critics and dedicated jazz aficionados alike lauded the festival's meticulous organization and the exceptional caliber of the artists involved. Such gatherings not only underscore Jakob Bro's significant influence on contemporary European jazz but also demonstrate the enduring appeal of intimate, high-art musical experiences in a fast-paced world. As the final chords resonated through the venue, leaving a lingering sense of tranquility, it was evident that the festival had achieved its goal of fostering a deep connection between artists and listeners. The resounding success of the weekend secures the Loveland Music Festival's reputation as a vital cultural touchstone for connoisseurs of innovative, soul-stirring music.",
-              "vocab": [
-                {
-                  "word": "spearheaded",
-                  "definition": "led or initiated an attack or campaign, or in this context, organized an event"
-                },
-                {
-                  "word": "aesthetic",
-                  "definition": "a set of principles underlying and guiding the work of a particular artist or artistic movement"
-                },
-                {
-                  "word": "prolific",
-                  "definition": "producing much fruit or foliage or many works; highly productive"
-                },
-                {
-                  "word": "conducive",
-                  "definition": "making a certain situation or outcome likely or possible"
-                },
-                {
-                  "word": "ornamentation",
-                  "definition": "things added to something to provide decoration; embellishment"
-                },
-                {
-                  "word": "aficionado",
-                  "definition": "a person who is very knowledgeable and enthusiastic about an activity, subject, or genre"
-                },
-                {
-                  "word": "touchstone",
-                  "definition": "a standard or criterion by which something's quality or authenticity is measured"
-                }
-              ]
-            }
-          },
-          "questions": [
-            {
-              "q": "Who organized the Loveland Music Festival?",
-              "a": "Jakob Bro."
-            },
-            {
-              "q": "What musical genre is Jakob Bro primarily known for?",
-              "a": "Jazz."
-            }
-          ],
-          "id": "ac21494cac3",
-          "source": "\"entertainment OR film OR music OR celebrity OR television when:2d\" - Google News",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPMEw2NUpNMXFjaXROQmpGODh2T2N6Ym9fSzlVdUlVVUJkc2Y2cjZSYndWZ2xqZjRCbF96T0RPRTVGODlzaVNpR1ZmM3V0ZTlGbzZOTGx6THgwTlExeDRweUJDOFdEQng0REc4RXNuZldRYmVrVkdaZ3NSc3JZeWpOLXRR?oc=5",
-          "published": "2026-12-13T18:16:32+09:00",
-          "category": "entertainment"
-        },
-        {
-          "headline": "Does the demise of TRNSMT mean the end of big music festivals in Scotland? - Yahoo",
-          "excerpt": "Does the demise of TRNSMT mean the end of big music festivals in Scotland? Yahoo",
-          "levels": {
-            "Beginner": {
-              "text": "Does the demise of TRNSMT mean the end of big music festivals in Scotland? Yahoo",
+              "text": "Parents, students push for separate music spaces at Sequim High School Peninsula Daily News",
               "vocab": []
             },
             "Intermediate": {
-              "text": "Does the demise of TRNSMT mean the end of big music festivals in Scotland? Yahoo",
+              "text": "Parents, students push for separate music spaces at Sequim High School Peninsula Daily News",
               "vocab": []
             },
             "Advanced": {
-              "text": "Does the demise of TRNSMT mean the end of big music festivals in Scotland? Yahoo",
+              "text": "Parents, students push for separate music spaces at Sequim High School Peninsula Daily News",
               "vocab": []
             }
           },
           "questions": [],
-          "id": "ac73f0e689d",
+          "id": "a1d511e1625",
           "source": "\"entertainment OR film OR music OR celebrity OR television when:2d\" - Google News",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRUFQTXpBVXF5LURTTlpiM1Q0SjhlWlEyVWRIdEpEdi00aTA3SDQ3VmQzLWtRd3RVVlcwXzlwbEt5MjBVRTVNYVgxSTExT3VKWmdzREdaYVcweDdSMTFEdmEtYUJYUEVydVkwOFZqQzVGa2Eta3R5QmttanIwNVlZOG51Mm9JS2tOZFBzcV9CazZWSEtRa210cDhmNkZ3SmlJSnBPekt3?oc=5",
-          "published": "2026-12-13T17:59:11+09:00",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQY1ZTVEZKUGI3Q0hRWk5BUy1NSWhicTg1NTRvTGNzeFVjSFo0SEJRZndWeGw2Y1Q5UUZHczVteGJ0aTN2ZzBLR1l3S0Z4bkhmN3d4ZWw2bFI4aENMdFItVGpuckVsbEZDUDJCTWdnLVYxZDZMMElpMFBGdDZ6R0c0bl92S3BaSDhVakpKLVpOY3VieUZsTzdteUdVUk9ieHM2NHdURzBsWi1PZEkxbjJYRGs5bEd4czQ?oc=5",
+          "published": "2026-12-14T18:34:20+09:00",
           "category": "entertainment"
         },
         {
-          "headline": "Review of the 2012 Movie 'The Avengers'",
-          "excerpt": "Looking back at the 2012 superhero movie 'The Avengers', critics and fans still see it as a great piece of cinema.",
+          "headline": "TV actor Lee Majors dies aged 87 as William Shatner pays tribute",
+          "excerpt": "Majors skyrocketed to fame in the 1960s to 1980s, with TV roles in The Fall Guy and The Six Million Dollar Man.",
           "levels": {
             "Beginner": {
-              "text": "The movie 'The Avengers' came out in the year 2012. It is a very famous film about comic book heroes. Many people love this movie because it is full of action and fun. Heroes like Iron Man, Thor, and Captain America work together to save the world from danger. They do not get along at first, but they learn to be a team. Today, people still watch this film and enjoy it very much. It brought many different comic book stories into one big movie for the very first time. This was a new idea back then, and it worked very well. Fans of all ages continue to watch these heroes fight bad guys and save the city of New York. It is a happy and exciting movie that brings joy to people all over the world.",
-              "vocab": [
-                {
-                  "word": "famous",
-                  "definition": "Known about by many people."
-                },
-                {
-                  "word": "hero",
-                  "definition": "A person who is admired for brave acts."
-                },
-                {
-                  "word": "danger",
-                  "definition": "The possibility of suffering harm or injury."
-                },
-                {
-                  "word": "team",
-                  "definition": "A group of players or people working together."
-                },
-                {
-                  "word": "joy",
-                  "definition": "A feeling of great pleasure and happiness."
-                }
-              ]
-            },
-            "Intermediate": {
-              "text": "Released in 2012, the superhero blockbuster 'The Avengers' continues to be remembered as a high point in modern cinema. Directed by Joss Whedon, the film successfully brought together several major characters from Marvel comic books into a single, cohesive story. Characters such as Iron Man, Captain America, Thor, the Hulk, Black Widow, and Hawkeye had to set aside their personal differences to confront an alien invasion led by Loki. \n\nAt the time, uniting multiple standalone film franchises into one shared universe was a massive gamble for the studio. However, the gamble paid off tremendously. The movie struck a rare balance between high-stakes action, witty humor, and genuine character development. Critics praised how the film managed to give each hero enough screen time without making the story feel overcrowded. \n\nMore than a decade later, 'The Avengers' still stands the test of time. While the superhero genre has seen countless sequels and imitators over the years, the 2012 original remains a gold standard for comic book adaptations. It proved that crowd-pleasing entertainment could also be critically successful and artistically satisfying. For both longtime comic fans and casual moviegoers, watching these iconic heroes assemble on screen for the very first time remains a moment of pure cinematic joy.",
-              "vocab": [
-                {
-                  "word": "blockbuster",
-                  "definition": "A very successful movie or book."
-                },
-                {
-                  "word": "cohesive",
-                  "definition": "Closely united and working well together."
-                },
-                {
-                  "word": "gamble",
-                  "definition": "An act that involves a risk but offers the chance of a good result."
-                },
-                {
-                  "word": "tremendously",
-                  "definition": "To a great extent; enormously."
-                },
-                {
-                  "word": "franchise",
-                  "definition": "A series of films linked by a common theme or characters."
-                },
-                {
-                  "word": "imitation",
-                  "definition": "The action of using something else as a model."
-                }
-              ]
-            },
-            "Advanced": {
-              "text": "More than a decade after its theatrical debut, Marvel’s 2012 epic 'The Avengers' endures as a masterclass in blockbuster filmmaking and a watershed moment for the superhero genre. Under the direction of Joss Whedon, the picture achieved what many industry analysts previously deemed impossible: the seamless convergence of disparate, multi-million-dollar film franchises into a singular, unified narrative ecosystem. By uniting Iron Man, Captain America, Thor, the Hulk, Black Widow, and Hawkeye against the formidable threat of Loki and his extraterrestrial army, the production established a lucrative blueprint for contemporary cinematic universes.\n\nWhat distinguishes 'The Avengers' from its numerous modern successors is its rigorous dedication to character dynamics. Rather than relying solely on hollow spectacle, Whedon anchored the narrative in the friction between distinct personalities. The initial mistrust and ideological clashes among the protagonists provided essential emotional stakes, transforming what could have been a chaotic exercise in brand synergy into a genuinely engaging ensemble drama. Furthermore, the picture struck an exquisite equilibrium between self-aware humor and high-stakes peril, ensuring the tone resonated with both die-hard comic enthusiasts and casual audiences alike.\n\nIn retrospect, the cultural footprint of 'The Avengers' cannot be overstated. It permanently altered Hollywood's economic and creative landscape, triggering a decade-long industry obsession with shared cinematic continuity. Yet, despite the proliferation of inferior copycats and superhero fatigue in recent years, the 2012 original retains its vitality. It stands as a testament to meticulous plotting, sharp dialogue, and pure cinematic joy—proving that spectacle, when paired with strong characterization, can indeed withstand the relentless erosion of passing time.",
-              "vocab": [
-                {
-                  "word": "watershed",
-                  "definition": "An event or period marking a turning point in a course of action or state of affairs."
-                },
-                {
-                  "word": "convergence",
-                  "definition": "The act of coming together to form a whole."
-                },
-                {
-                  "word": "disparate",
-                  "definition": "Essentially different in kind; not allowing comparison."
-                },
-                {
-                  "word": "lucrative",
-                  "definition": "Producing a great deal of profit."
-                },
-                {
-                  "word": "synergy",
-                  "definition": "The interaction of multiple elements to produce a combined effect greater than the sum of their separate effects."
-                },
-                {
-                  "word": "equilibrium",
-                  "definition": "A state of balance between opposing forces or actions."
-                },
-                {
-                  "word": "proliferation",
-                  "definition": "Rapid increase in the number or amount of something."
-                },
-                {
-                  "word": "meticulous",
-                  "definition": "Showing great attention to detail; very careful and precise."
-                }
-              ]
-            }
-          },
-          "questions": [
-            {
-              "q": "In what year was the movie 'The Avengers' released?",
-              "a": "It was released in 2012."
-            },
-            {
-              "q": "Who directed the 2012 film 'The Avengers'?",
-              "a": "Joss Whedon directed the film."
-            }
-          ],
-          "id": "abd741d5be3",
-          "source": "\"entertainment OR film OR music OR celebrity OR television when:2d\" - Google News",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1TN3FGeGNGZV82REJ1RFV5WXRGTm1Sa1ZBWENzUHVWU1RkT0JPYTBVX0t2U2ZLR0xOMEtWRURzZjlGTlBXeGxtdGhXSGxveUMwT1BUR3N2bW5kdjhEOFhjYW9Qd0VOUlE?oc=5",
-          "published": "2026-12-13T17:34:12+09:00",
-          "category": "entertainment"
-        },
-        {
-          "headline": "Music Legend, 92, Hospitalized Months After Canceling Tour - The Daily Beast",
-          "excerpt": "Music Legend, 92, Hospitalized Months After Canceling Tour The Daily Beast",
-          "levels": {
-            "Beginner": {
-              "text": "Music Legend, 92, Hospitalized Months After Canceling Tour The Daily Beast",
+              "text": "Majors skyrocketed to fame in the 1960s to 1980s, with TV roles in The Fall Guy and The Six Million Dollar Man.",
               "vocab": []
             },
             "Intermediate": {
-              "text": "Music Legend, 92, Hospitalized Months After Canceling Tour The Daily Beast",
+              "text": "Majors skyrocketed to fame in the 1960s to 1980s, with TV roles in The Fall Guy and The Six Million Dollar Man.",
               "vocab": []
             },
             "Advanced": {
-              "text": "Music Legend, 92, Hospitalized Months After Canceling Tour The Daily Beast",
+              "text": "Majors skyrocketed to fame in the 1960s to 1980s, with TV roles in The Fall Guy and The Six Million Dollar Man.",
               "vocab": []
             }
           },
           "questions": [],
-          "id": "abcd913d5b2",
-          "source": "\"entertainment OR film OR music OR celebrity OR television when:2d\" - Google News",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZFJiUkIzcjJodzlvQVZRN25HcmVZX3ZmUjF3MHg4cEItZ0lSYnpfVjIyaFVyTDBTT1JNcjM4dXpUZW41ZXVUZlVJRmR3amtsaGl4VVB4TkVFRS04Qi1rMGRtTS1CZzNxTTdvT0JFa1FRMFNWYmo2SFVsWGZ4eWdBUlRYMHZ6WEdSZnp0dWhJQ1FoaU1BeWdCLTMxTEdHQmZFTnc?oc=5",
-          "published": "2026-12-13T17:30:57+09:00",
+          "id": "aaa883f8a09",
+          "source": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/cqx2wzne0v47o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-14T18:29:25+09:00",
           "category": "entertainment"
         },
         {
-          "headline": "Bad Day - film-authority.com",
-          "excerpt": "Bad Day film-authority.com",
+          "headline": "UMG bets $800m on China’s pop heritage with Strait Music JV - Music Ally",
+          "excerpt": "UMG bets $800m on China’s pop heritage with Strait Music JV Music Ally",
           "levels": {
             "Beginner": {
-              "text": "Bad Day film-authority.com",
+              "text": "UMG bets $800m on China’s pop heritage with Strait Music JV Music Ally",
               "vocab": []
             },
             "Intermediate": {
-              "text": "Bad Day film-authority.com",
+              "text": "UMG bets $800m on China’s pop heritage with Strait Music JV Music Ally",
               "vocab": []
             },
             "Advanced": {
-              "text": "Bad Day film-authority.com",
+              "text": "UMG bets $800m on China’s pop heritage with Strait Music JV Music Ally",
               "vocab": []
             }
           },
           "questions": [],
-          "id": "a5844b822a0",
+          "id": "a94744be2df",
           "source": "\"entertainment OR film OR music OR celebrity OR television when:2d\" - Google News",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE10QnpEclFrR2tUbkRRTWE0cDJYcnE3RUUyT0FwNFEzSW1lczFhbTdlaHdRYmhwV2sybUltWGVxTmdJX1IxTFRtVGZLQ3lzTFVzTXl6QjRLLWZMUQ?oc=5",
-          "published": "2026-12-13T17:27:03+09:00",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZXl4eU40YVFQVHZRbFpjcDdSMS1nN0ZfQjZpYWhmWWxtOFkwQkw4TTFNc0pNc0xrQUIwcEQtdHpnYzNPXzN2Mmtnemd5cUU0QUxiZW5mUEJQWGh4UW4yRUI1TkdlWTNwQk9sb2tNQlBIOW85LUkyUElaTlJSX0MxR3JCS1RpR1FHZUVIcXZsTHRsTDVOQkE?oc=5",
+          "published": "2026-12-14T18:15:00+09:00",
+          "category": "entertainment"
+        },
+        {
+          "headline": "“Chasing Dust,” Produced by Joao Castello ’27, Ben Doerksen ’27, and Brian Peveler ’27, Is Making Dreams Come True - Azusa Pacific University",
+          "excerpt": "“Chasing Dust,” Produced by Joao Castello ’27, Ben Doerksen ’27, and Brian Peveler ’27, Is Making Dreams Come True Azusa Pacific University",
+          "levels": {
+            "Beginner": {
+              "text": "“Chasing Dust,” Produced by Joao Castello ’27, Ben Doerksen ’27, and Brian Peveler ’27, Is Making Dreams Come True Azusa Pacific University",
+              "vocab": []
+            },
+            "Intermediate": {
+              "text": "“Chasing Dust,” Produced by Joao Castello ’27, Ben Doerksen ’27, and Brian Peveler ’27, Is Making Dreams Come True Azusa Pacific University",
+              "vocab": []
+            },
+            "Advanced": {
+              "text": "“Chasing Dust,” Produced by Joao Castello ’27, Ben Doerksen ’27, and Brian Peveler ’27, Is Making Dreams Come True Azusa Pacific University",
+              "vocab": []
+            }
+          },
+          "questions": [],
+          "id": "a5c4cd0aa4b",
+          "source": "\"entertainment OR film OR music OR celebrity OR television when:2d\" - Google News",
+          "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxObmRILVdLZUI4d2ppRGhIMVl5R1ppcHhxR1Y5REhBRjF0NGY1QW1vbEtyQTBrYzNxcUZKM3BPcS14QU1sN1RNclFWMkp6UzJhOFBSd0RRa0NYNFBqRFl3OFZnYVVKNkN2MTJTcHNRcTVSNnA0eFExc0p3YTV4VTBHclU2clFsdTc3YXpHTzM3QzdQaVZZcXVwTHdrOVZWZktfN0QwVE1uRnRrZnhCVHVrOGQ1U2tOTmJKcHJQYVJTMDk2Rlc3bFlqa0FaZlUybldPZjBEdV9FMWRSTUxDZ0Ntd1M1QjlOYl9DQWc2LWd3UDZMaVZMUHc2ckhIWnBreDQ?oc=5",
+          "published": "2026-12-14T18:08:18+09:00",
+          "category": "entertainment"
+        },
+        {
+          "headline": "Film Review: Josephine - Substack",
+          "excerpt": "Film Review: Josephine Substack",
+          "levels": {
+            "Beginner": {
+              "text": "Film Review: Josephine Substack",
+              "vocab": []
+            },
+            "Intermediate": {
+              "text": "Film Review: Josephine Substack",
+              "vocab": []
+            },
+            "Advanced": {
+              "text": "Film Review: Josephine Substack",
+              "vocab": []
+            }
+          },
+          "questions": [],
+          "id": "afa85c3d7bb",
+          "source": "\"entertainment OR film OR music OR celebrity OR television when:2d\" - Google News",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5SZnRYaGQ3UFJYaU5BWUpGR1V5bXZZZW9TYUJPaUFnWDNuYVZyc0VvaGQ4V1NzUnBJT3VEdGczd3BCSUs2UDNHNkViZXVLNkl1dmJuZXg5aU45TU5YSzU1ckpHX2NaYWM?oc=5",
+          "published": "2026-12-14T18:06:04+09:00",
           "category": "entertainment"
         }
       ]
@@ -1188,474 +1188,302 @@
   ],
   "home": [
     {
-      "headline": "Could Pakistan’s Gwadar port offer Iran trade lifeline as US sanctions bite? - Al-Monitor",
-      "excerpt": "Could Pakistan’s Gwadar port offer Iran trade lifeline as US sanctions bite? Al-Monitor",
+      "headline": "Local Business Struck by Weekend Fire - WHTC",
+      "excerpt": "Local Business Struck by Weekend Fire WHTC",
       "levels": {
         "Beginner": {
-          "text": "Could Pakistan’s Gwadar port offer Iran trade lifeline as US sanctions bite? Al-Monitor",
+          "text": "Local Business Struck by Weekend Fire WHTC",
           "vocab": []
         },
         "Intermediate": {
-          "text": "Could Pakistan’s Gwadar port offer Iran trade lifeline as US sanctions bite? Al-Monitor",
+          "text": "Local Business Struck by Weekend Fire WHTC",
           "vocab": []
         },
         "Advanced": {
-          "text": "Could Pakistan’s Gwadar port offer Iran trade lifeline as US sanctions bite? Al-Monitor",
+          "text": "Local Business Struck by Weekend Fire WHTC",
           "vocab": []
         }
       },
       "questions": [],
-      "id": "a3d78bfaffa",
+      "id": "af253b5f40a",
       "source": "\"business OR company OR trade when:2d\" - Google News",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOcUZtQ21HR29zYmZNODNXTEl1STZXcHRJUFdtd1ozQTZnTnVpcS05TkpKU2ZFcGZtVUlydGZwWmJuR0QtNkxTNnBvTlgxeWVNNjJ4eFlONFhqZGc0bjRSUW5OV0JDLU5KOUV3bXhvNGoyYUJ3MWdFSWxDTTBDZVlDMkRnc0JFWGNidDJmcmNPNjYyczhUM1NtcFlrSkM0ejRITlFZN2xrb1htbWptNlhrVmNRMVhWSkU?oc=5",
-      "published": "2026-12-13T18:12:12+09:00",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE43ZE0wSF9QM3lOVnBpZDRMZGVWVXRzY2otVTZqUC1yV2hnSUtxTEhUTW5vNjlMd2xnbUVVZGs5VEhURkRYUWhUNUt3c1hUMFI0dXJhUEY1YmJIdVMtdURMSFdBT21LUWx4VGlVaHNfaU5xSGZU?oc=5",
+      "published": "2026-12-14T18:37:48+09:00",
       "category": "business",
       "category_title": "Business"
     },
     {
-      "headline": "I spent 4 days in rural Louisiana to see what the AI boom means for small-town America - Business Insider",
-      "excerpt": "I spent 4 days in rural Louisiana to see what the AI boom means for small-town America Business Insider",
+      "headline": "Trump hosts G20 leaders as trade tensions and global divisions loom - Howl.Link",
+      "excerpt": "Trump hosts G20 leaders as trade tensions and global divisions loom Howl.Link",
       "levels": {
         "Beginner": {
-          "text": "I spent 4 days in rural Louisiana to see what the AI boom means for small-town America Business Insider",
+          "text": "Trump hosts G20 leaders as trade tensions and global divisions loom Howl.Link",
           "vocab": []
         },
         "Intermediate": {
-          "text": "I spent 4 days in rural Louisiana to see what the AI boom means for small-town America Business Insider",
+          "text": "Trump hosts G20 leaders as trade tensions and global divisions loom Howl.Link",
           "vocab": []
         },
         "Advanced": {
-          "text": "I spent 4 days in rural Louisiana to see what the AI boom means for small-town America Business Insider",
+          "text": "Trump hosts G20 leaders as trade tensions and global divisions loom Howl.Link",
           "vocab": []
         }
       },
       "questions": [],
-      "id": "ae700511f98",
+      "id": "a82f4e8deed",
       "source": "\"business OR company OR trade when:2d\" - Google News",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOM3BMSlZMMVVXbTMwMm5QSHF3SUw1TmY0ejlmYjZqYTlad2FGeVVDMG0wbjB5dWlVZ3hTNkRSZWhQZm5uVmhaVzh4VE1YSlZmcnU0Wm9tcmdjTjk3Vk95UDlZZ3ZUSk44b3hIaVVjQnpMRFhGMGJtSk5WeThjY1MySEcxWmhwb1U?oc=5",
-      "published": "2026-12-13T18:01:00+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBNT2xvZl9fQlNCSkZLdlJSQ2szbWsxZy1tM3Biemx4RzlUZmhpR3U0d3c5MHFYT29HTFFB?oc=5",
+      "published": "2026-12-14T18:36:01+09:00",
       "category": "business",
       "category_title": "Business"
     },
     {
-      "headline": "Little ‘festive cheer’ for borrowers facing back-to-back interest rate hikes - Yahoo Finance UK",
-      "excerpt": "Little ‘festive cheer’ for borrowers facing back-to-back interest rate hikes Yahoo Finance UK",
+      "headline": "Hezbollah supporters block central bank entrances in Beirut - Anadolu Ajansı",
+      "excerpt": "Hezbollah supporters block central bank entrances in Beirut Anadolu Ajansı",
       "levels": {
         "Beginner": {
-          "text": "Little ‘festive cheer’ for borrowers facing back-to-back interest rate hikes Yahoo Finance UK",
+          "text": "Hezbollah supporters block central bank entrances in Beirut Anadolu Ajansı",
           "vocab": []
         },
         "Intermediate": {
-          "text": "Little ‘festive cheer’ for borrowers facing back-to-back interest rate hikes Yahoo Finance UK",
+          "text": "Hezbollah supporters block central bank entrances in Beirut Anadolu Ajansı",
           "vocab": []
         },
         "Advanced": {
-          "text": "Little ‘festive cheer’ for borrowers facing back-to-back interest rate hikes Yahoo Finance UK",
+          "text": "Hezbollah supporters block central bank entrances in Beirut Anadolu Ajansı",
           "vocab": []
         }
       },
       "questions": [],
-      "id": "ac22f4382bf",
+      "id": "ad64005174b",
       "source": "\"economy OR inflation OR GDP OR central bank when:2d\" - Google News",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSWw0Nzh0UU1vOFNNWDNpTkcwQ1NaTnl1YmdPZWVvZUlIX3JXMFVsWEY4cU93UkZ5RVUteTE0OVFKVWRuLTY5N2phOWdOc2pSOHNvUjJRWmx5UHlLQzVUYXFrbDA4SENvY01BYm5SdDRZWl81TEh3YVB2YmJfNWtrYXZVaEYwUS1hdXd5LUx5VQ?oc=5",
-      "published": "2026-12-13T18:00:35+09:00",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRGEycHNOaWdYN2hrSXJTR2x2UVQ4eElrZndGYjh6N3JmbVFBaTlpdTlqb0JUNDU1SGF4Y202em1lYmY3b1QzZ3BGdk9DVzdYYmpETUhyc2kwcTRER29YTEtOWmVIUkhsclNMMEZpdzZUOTAwd2JBX195MUZIb3Zfc0hhdEFoTnNiRVhWS2JreTRLVW1YRkl5a2VMUlgtV1VYaDhhUVo1R2xXMlBWR0E?oc=5",
+      "published": "2026-12-14T18:43:34+09:00",
       "category": "economics",
       "category_title": "Economics"
     },
     {
-      "headline": "UK unveils financial market tokenisation roadmap, targets link to central bank money settlement system by 2028 - 디지털투데이",
-      "excerpt": "UK unveils financial market tokenisation roadmap, targets link to central bank money settlement system by 2028 디지털투데이",
+      "headline": "Will the Bank of England Raise Interest Rates to 4.25% This Week? - Morningstar",
+      "excerpt": "Will the Bank of England Raise Interest Rates to 4.25% This Week? Morningstar",
       "levels": {
         "Beginner": {
-          "text": "UK unveils financial market tokenisation roadmap, targets link to central bank money settlement system by 2028 디지털투데이",
+          "text": "Will the Bank of England Raise Interest Rates to 4.25% This Week? Morningstar",
           "vocab": []
         },
         "Intermediate": {
-          "text": "UK unveils financial market tokenisation roadmap, targets link to central bank money settlement system by 2028 디지털투데이",
+          "text": "Will the Bank of England Raise Interest Rates to 4.25% This Week? Morningstar",
           "vocab": []
         },
         "Advanced": {
-          "text": "UK unveils financial market tokenisation roadmap, targets link to central bank money settlement system by 2028 디지털투데이",
+          "text": "Will the Bank of England Raise Interest Rates to 4.25% This Week? Morningstar",
           "vocab": []
         }
       },
       "questions": [],
-      "id": "aa1d95cdff9",
+      "id": "a5f08360275",
       "source": "\"economy OR inflation OR GDP OR central bank when:2d\" - Google News",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPWWpqbGtKQWlLSi1jOHQ0V21YQ0VldWtUNnphUnV1cWRYMHVWRWtteGRLZXFJS0pEYUdtZ0JESllsaEpuNUpVWGlkeVltSHA2czd0d1hhUGdnanhUbmxqRHY5cGZXR1RaUDFkQl9UbUVkc0FQMlBZRzEzdm9OcUNDS0JyLVBlWERRXzRDMlJmQjRLeEQyRTF6cEJ0eVRIVms5eDBwaV80Y2dldTlsRXExeTdoRmlFWmtYWGo1S3RuOTB0emhBQTQ5UnhOTHNidEVlbHNnV3FjVWxFWTY1ZHdVMXQ0anQ3ZGc?oc=5",
-      "published": "2026-12-13T17:50:34+09:00",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQW9pVm9CdTQya010TTRCbEI5MUpRcjRyV0t2TzR1YUJOckp0X0Jqel9qM0VoZFdzUVRVaVZraTV2QTVKc0FIVFVJX3JBbmF6SnFiT3NEUmJ1S0V3Q3c3eDhxUkwwVi1IRk5uSndua0dpWlEyTVdZV2RNVVh5bkNpcENFUEp0ZEp2ZVFlWUl3M2MwbXpaeXJCZ0hsb0lldw?oc=5",
+      "published": "2026-12-14T18:40:22+09:00",
       "category": "economics",
       "category_title": "Economics"
     },
     {
-      "headline": "Netanyahu Supporters Protest and Claim Election Theft in Israel",
-      "excerpt": "Supporters of Israeli leader Benjamin Netanyahu gathered for a large rally, claiming that the recent election was stolen from them.",
+      "headline": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+      "excerpt": "Dozens are believed to be trapped as the quake in Gansu collapsed buildings and homes.",
       "levels": {
         "Beginner": {
-          "text": "People in Israel are talking about a new protest. Supporters of Benjamin Netanyahu came together for a big rally. They shouted and held signs in the streets. These people believe that the last election was not fair. They are saying that the election was stolen.\n\nBenjamin Netanyahu is a very important leader in Israel. Many people like him and want him to lead the country. Recently, there were big changes in the government. A new group of leaders took power. Netanyahu's fans are very angry about this change.\n\nAt the rally, the crowd listened to speakers talk about politics. People wore special clothes and waved national flags. The police watched the crowd to keep everyone safe. There was a lot of noise and excitement. Protests like this show that people have very different ideas about the future of their country. The situation remains tense as political leaders try to solve these problems and keep the peace.",
-          "vocab": [
-            {
-              "word": "rally",
-              "definition": "A large public meeting for a political purpose."
-            },
-            {
-              "word": "stolen",
-              "definition": "Taken away illegally or unfairly."
-            },
-            {
-              "word": "leader",
-              "definition": "A person who is in charge of a group or country."
-            },
-            {
-              "word": "angry",
-              "definition": "Feeling or showing strong annoyance or displeasure."
-            },
-            {
-              "word": "crowd",
-              "definition": "A large number of people gathered together in one place."
-            }
-          ]
+          "text": "Dozens are believed to be trapped as the quake in Gansu collapsed buildings and homes.",
+          "vocab": []
         },
         "Intermediate": {
-          "text": "Tensions have risen in Israel as supporters of former leader Benjamin Netanyahu organized a large street rally. During the demonstration, participants voiced their anger and claimed that the recent national election results were the result of a theft. The supporters argue that the political process was unfair and that their chosen leader was wrongfully removed from power.\n\nBenjamin Netanyahu has been a dominant figure in Israeli politics for many years, serving multiple terms as prime minister. However, a coalition of opposition parties recently managed to form a new government, pushing Netanyahu and his allies into the opposition. This political shift deeply divided the country, leaving many loyal citizens feeling frustrated and alienated.\n\nDuring the recent rally, passionate crowds gathered to listen to speeches and express solidarity with Netanyahu. Demonstrators waved Israeli flags and chanted slogans criticizing the current government. Law enforcement officers were present in significant numbers to monitor the situation and maintain public order. While political rallies are a normal part of a democratic society, claims that an election was stolen raise serious concerns about trust in democratic institutions. Political analysts note that such intense polarization could make future governance even more difficult as the nation tries to navigate these deep political divisions and find a path forward.",
-          "vocab": [
-            {
-              "word": "demonstration",
-              "definition": "A public meeting or march protesting against something or expressing a political view."
-            },
-            {
-              "word": "coalition",
-              "definition": "An alliance for combined action, especially a temporary alliance of political parties."
-            },
-            {
-              "word": "opposition",
-              "definition": "The political parties that are not in power."
-            },
-            {
-              "word": "frustrated",
-              "definition": "Feeling annoyed or upset because of inability to change or achieve something."
-            },
-            {
-              "word": "solidarity",
-              "definition": "Unity or agreement of feeling or action, especially among individuals with a common interest."
-            },
-            {
-              "word": "polarization",
-              "definition": "Division into two sharply contrasting groups or sets of opinions or beliefs."
-            }
-          ]
+          "text": "Dozens are believed to be trapped as the quake in Gansu collapsed buildings and homes.",
+          "vocab": []
         },
         "Advanced": {
-          "text": "A climate of political agitation has intensified in Israel following a sizable demonstration staged by loyalists of former Prime Minister Benjamin Netanyahu. Gathering in prominent public squares, the crowds levied serious accusations against the democratic process, vociferously claiming that the most recent national election constituted a systematic theft of power. These demonstrators contend that the electoral outcome was illegitimate and that their political champion was unjustly unseated by a fragmented yet opportunistic parliamentary coalition.\n\nNetanyahu, whose long-tenured dominance defined modern Israeli politics, found himself relegated to the opposition after a disparate alliance of ideological factions united to form a governing coalition. This transition of authority sent shockwaves through his base of supporters, many of whom view the current administration as a betrayal of the popular will. The recent rally served as a visceral manifestation of this discontent, characterized by fiery rhetoric, national iconography, and an impassioned defense of Netanyahu's political legacy.\n\nSecurity forces maintained a visible presence to preempt potential unrest, ensuring that the demonstration remained largely orderly despite the volatile atmosphere. Nevertheless, allegations that an election has been compromised—even when lacking substantive judicial backing—carry profound implications for civic trust. Political scientists frequently warn that eroding confidence in electoral integrity weakens the foundational pillars of representative democracy. As Israel navigates this precarious juncture, the stark societal divisions underscored by these protests suggest that forging national consensus will remain an arduous endeavor for the foreseeable future.",
-          "vocab": [
-            {
-              "word": "agitation",
-              "definition": "A campaign or protest by a group of people to arouse public concern or achieve a political goal."
-            },
-            {
-              "word": "vociferously",
-              "definition": "In a way that expresses opinions or complaints loudly and forcefully."
-            },
-            {
-              "word": "illegitimate",
-              "definition": "Not authorized by the law; not genuine or fair."
-            },
-            {
-              "word": "relegated",
-              "definition": "Dismissed to an inferior rank or position."
-            },
-            {
-              "word": "visceral",
-              "definition": "Relating to deep inward feelings rather than to the intellect."
-            },
-            {
-              "word": "preempt",
-              "definition": "To prevent something from happening by taking action first."
-            },
-            {
-              "word": "precarious",
-              "definition": "Not securely held or in position; dangerously likely to fall or collapse."
-            },
-            {
-              "word": "arduous",
-              "definition": "Involving or requiring strenuous effort; difficult and tiring."
-            }
-          ]
+          "text": "Dozens are believed to be trapped as the quake in Gansu collapsed buildings and homes.",
+          "vocab": []
         }
       },
-      "questions": [
-        {
-          "q": "What did Benjamin Netanyahu's supporters claim happened during the election?",
-          "a": "They claimed that the election was stolen and that the process was unfair."
-        },
-        {
-          "q": "How did Netanyahu transition from leading the government to the opposition?",
-          "a": "A coalition of opposition parties managed to form a new government, pushing Netanyahu and his allies out of power."
-        }
-      ],
-      "id": "a8599963f50",
-      "source": "\"world politics OR government OR election when:2d\" - Google News",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNY3lyc3dIVUxaaUlBOWRweVQ4OG5ESnNFQjI1ZXJmalcxeUU5QU1DaXl5R2VmMURPQ0J6alNKNnJidnFYaHpVZUppQ1RkTkdHemxEdU1JRE1fYkxqcXE3bVNNd1RTZDZySnd4VTZPTV9mX1I0Wk5xT2NaY0x6cVZMSzhsbXFzbHVLWkNfam04ZDFzX1l1dFRhcWh6TGU4M2cxLUs0NWoxZTJpZw?oc=5",
-      "published": "2026-12-13T17:04:42+09:00",
+      "questions": [],
+      "id": "a19dc27642e",
+      "source": "BBC News",
+      "link": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-14T18:43:56+09:00",
       "category": "politics",
       "category_title": "Politics"
     },
     {
-      "headline": "Chileans turn on far-right president who took power after election landslide - BreakingNews.ie",
-      "excerpt": "Chileans turn on far-right president who took power after election landslide BreakingNews.ie",
+      "headline": "Britain won’t be ready for war by 2030, parliamentarians warn – UK politics live",
+      "excerpt": "Report outlines UK’s lack of preparedness as government accuses Russia of cyber-attack on energy sector in June Here is the Press Associatio",
       "levels": {
         "Beginner": {
-          "text": "Chileans turn on far-right president who took power after election landslide BreakingNews.ie",
+          "text": "Report outlines UK’s lack of preparedness as government accuses Russia of cyber-attack on energy sector in June Here is the Press Association’s summary of what today’s report from the All-Party Parliamentary Group on Rearmament says about the UK not being ready for war. In the case of war, the cross-party report warned the UK could not: -Defend its cities and bases from missile and drone attack. Continue reading...",
           "vocab": []
         },
         "Intermediate": {
-          "text": "Chileans turn on far-right president who took power after election landslide BreakingNews.ie",
+          "text": "Report outlines UK’s lack of preparedness as government accuses Russia of cyber-attack on energy sector in June Here is the Press Association’s summary of what today’s report from the All-Party Parliamentary Group on Rearmament says about the UK not being ready for war. In the case of war, the cross-party report warned the UK could not: -Defend its cities and bases from missile and drone attack. Continue reading...",
           "vocab": []
         },
         "Advanced": {
-          "text": "Chileans turn on far-right president who took power after election landslide BreakingNews.ie",
+          "text": "Report outlines UK’s lack of preparedness as government accuses Russia of cyber-attack on energy sector in June Here is the Press Association’s summary of what today’s report from the All-Party Parliamentary Group on Rearmament says about the UK not being ready for war. In the case of war, the cross-party report warned the UK could not: -Defend its cities and bases from missile and drone attack. Continue reading...",
           "vocab": []
         }
       },
       "questions": [],
-      "id": "a02220b9b8b",
-      "source": "\"world politics OR government OR election when:2d\" - Google News",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdWd1NWJienpubEpBaVFRYzBISE44RktySnZzRlItclpkbjlldm9DUktiY0oydEpCNzgxS09GODJncmdOaF9XU3B5bVYyUnVxWDg3Ry1mMXhjR0k5MjFPeVFvajVUck1sQTFWdG02TDYxbmJVRWdPbGN6VnVLdS03eXVjZXIydVFwdnZibUFGRjRDN2hEV0l0ZHd1YVo3WTFXbEh2OFQtMFZyRVJMc3FDUUpDbXJGbDR0cjlVS3hBMmdncVkx?oc=5",
-      "published": "2026-12-13T16:00:52+09:00",
+      "id": "a51766a7393",
+      "source": "Politics | The Guardian",
+      "link": "https://www.theguardian.com/politics/live/2026/dec/14/defense-report-nato-russia-cyber-attack-g20-burnham-labour-conservatives-latest-news-updates",
+      "published": "2026-12-14T18:38:32+09:00",
       "category": "politics",
       "category_title": "Politics"
     },
     {
-      "headline": "Netflix deal for World Cup takes streaming services’ push into sports to new level - The Japan Times",
-      "excerpt": "Netflix deal for World Cup takes streaming services’ push into sports to new level The Japan Times",
+      "headline": "Vasseur resigns as Ferrari team boss",
+      "excerpt": "Frederic Vasseur resigns as Ferrari team principal with immediate effect.",
       "levels": {
         "Beginner": {
-          "text": "Netflix deal for World Cup takes streaming services’ push into sports to new level The Japan Times",
+          "text": "Frederic Vasseur resigns as Ferrari team principal with immediate effect.",
           "vocab": []
         },
         "Intermediate": {
-          "text": "Netflix deal for World Cup takes streaming services’ push into sports to new level The Japan Times",
+          "text": "Frederic Vasseur resigns as Ferrari team principal with immediate effect.",
           "vocab": []
         },
         "Advanced": {
-          "text": "Netflix deal for World Cup takes streaming services’ push into sports to new level The Japan Times",
+          "text": "Frederic Vasseur resigns as Ferrari team principal with immediate effect.",
           "vocab": []
         }
       },
       "questions": [],
-      "id": "a48203c8245",
-      "source": "\"sports when:2d\" - Google News",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPYmcza3g3bGpyOEgwRG9aLW9vRG82cWdLRXQ0dmt1Z09NQ193V2hrNHNPcVNLVF82RDE2dWd5YnF0b2hyOTZ6S2I4NUFyQVVlTzZBd3ZydndrSmhoUXJ6WGNWbFNrck1yVGZaUnlkbGJSSGNVV2l5aDM3aFhIWkticlJrSzZLakg0b0pBZ0tNQkg?oc=5",
-      "published": "2026-12-13T18:15:00+09:00",
+      "id": "a907fe83839",
+      "source": "BBC Sport",
+      "link": "https://www.bbc.co.uk/sport/formula1/articles/c6lywezvrrn8o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-14T18:40:34+09:00",
       "category": "sports",
       "category_title": "Sports"
     },
     {
-      "headline": "Premier League, WSL, Scottish League Cup final buildup and more – matchday live",
-      "excerpt": "⚽ Countdown to all Sunday’s live football action ⚽ Tables | Top scorers | Follow us on Instagram | Email us Time to hand over to Rob Smyth. ",
+      "headline": "Carse recalled and in contention for first Test",
+      "excerpt": "Brydon Carse is recalled to the England squad for the first time since an incident outside a Derby nightclub and is in contention to play in",
       "levels": {
         "Beginner": {
-          "text": "⚽ Countdown to all Sunday’s live football action ⚽ Tables | Top scorers | Follow us on Instagram | Email us Time to hand over to Rob Smyth. Another week, another VAR controversy for Manchester City to rage against. “They told me that both decisions were correct, their goal and our goal, at least,” Maresca said. “The problem is when they took time and the decision is wrong, that unfortunately happened already.” Continue reading...",
+          "text": "Brydon Carse is recalled to the England squad for the first time since an incident outside a Derby nightclub and is in contention to play in the Test series opener against South Africa.",
           "vocab": []
         },
         "Intermediate": {
-          "text": "⚽ Countdown to all Sunday’s live football action ⚽ Tables | Top scorers | Follow us on Instagram | Email us Time to hand over to Rob Smyth. Another week, another VAR controversy for Manchester City to rage against. “They told me that both decisions were correct, their goal and our goal, at least,” Maresca said. “The problem is when they took time and the decision is wrong, that unfortunately happened already.” Continue reading...",
+          "text": "Brydon Carse is recalled to the England squad for the first time since an incident outside a Derby nightclub and is in contention to play in the Test series opener against South Africa.",
           "vocab": []
         },
         "Advanced": {
-          "text": "⚽ Countdown to all Sunday’s live football action ⚽ Tables | Top scorers | Follow us on Instagram | Email us Time to hand over to Rob Smyth. Another week, another VAR controversy for Manchester City to rage against. “They told me that both decisions were correct, their goal and our goal, at least,” Maresca said. “The problem is when they took time and the decision is wrong, that unfortunately happened already.” Continue reading...",
+          "text": "Brydon Carse is recalled to the England squad for the first time since an incident outside a Derby nightclub and is in contention to play in the Test series opener against South Africa.",
           "vocab": []
         }
       },
       "questions": [],
-      "id": "a9fb75fde07",
-      "source": "Sport | The Guardian",
-      "link": "https://www.theguardian.com/football/live/2026/dec/13/premier-league-wsl-scottish-league-cup-final-buildup-and-more-football-matchday-live",
-      "published": "2026-12-13T18:08:56+09:00",
+      "id": "a7668d6928f",
+      "source": "BBC Sport",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cw074l53g5plo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-14T18:32:22+09:00",
       "category": "sports",
       "category_title": "Sports"
     },
     {
-      "headline": "Korean investors double down on leveraged ETFs as losses mount - KED Global",
-      "excerpt": "Korean investors double down on leveraged ETFs as losses mount KED Global",
+      "headline": "Why is Vanda Pharmaceuticals stock sliding today? - Investing.com",
+      "excerpt": "Why is Vanda Pharmaceuticals stock sliding today? Investing.com",
       "levels": {
         "Beginner": {
-          "text": "Korean investors double down on leveraged ETFs as losses mount KED Global",
+          "text": "Why is Vanda Pharmaceuticals stock sliding today? Investing.com",
           "vocab": []
         },
         "Intermediate": {
-          "text": "Korean investors double down on leveraged ETFs as losses mount KED Global",
+          "text": "Why is Vanda Pharmaceuticals stock sliding today? Investing.com",
           "vocab": []
         },
         "Advanced": {
-          "text": "Korean investors double down on leveraged ETFs as losses mount KED Global",
+          "text": "Why is Vanda Pharmaceuticals stock sliding today? Investing.com",
           "vocab": []
         }
       },
       "questions": [],
-      "id": "a0df943cb9e",
+      "id": "abc325f2927",
       "source": "\"stock market OR finance OR markets OR investing when:2d\" - Google News",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE52S3lTcHJwczdpWnlUUHEzSzF4UTF1akNBZE56Uks3SUxOaFBRTWpxekxKLW83eUJSdmVJR0s3Z2pQVS0xLUoyTWpCRnk3bkVFOWhxajRqQVhmSVYwcXJVT3ktb1MtTmFtZkRzRDdydXJWUzIzUXVzMGJn?oc=5",
-      "published": "2026-12-13T18:18:00+09:00",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPa2dCRXc1dnljWF9yRzktQ1NCODRLamlaa2NJMU9xenUtOFg4S2Z0MjJFMUxidDNWTVl3ZmxZZlBFejNFMm51SGs3MVNvT0xnbi12VkF0NUg3ck5kRGZ4MEd0WUF0UG1mWEpQOF9OUUlKbkJWVjU2Y0h6eWcwSk41WjBMN1l0ZTFia000akdpQmJtX0E1UkVDWGx4aWh4eDlacE1zdkVOd3JUX3U4MW9Z?oc=5",
+      "published": "2026-12-14T18:44:11+09:00",
       "category": "finance",
       "category_title": "Finance"
     },
     {
-      "headline": "MercadoLibre Stock Continues to Struggle. Here's How History Paves the Way for a Massive Rebound. - The Motley Fool",
-      "excerpt": "MercadoLibre Stock Continues to Struggle. Here's How History Paves the Way for a Massive Rebound. The Motley Fool",
+      "headline": "Why is Rhythm Pharmaceuticals stock surging today? - Investing.com",
+      "excerpt": "Why is Rhythm Pharmaceuticals stock surging today? Investing.com",
       "levels": {
         "Beginner": {
-          "text": "MercadoLibre Stock Continues to Struggle. Here's How History Paves the Way for a Massive Rebound. The Motley Fool",
+          "text": "Why is Rhythm Pharmaceuticals stock surging today? Investing.com",
           "vocab": []
         },
         "Intermediate": {
-          "text": "MercadoLibre Stock Continues to Struggle. Here's How History Paves the Way for a Massive Rebound. The Motley Fool",
+          "text": "Why is Rhythm Pharmaceuticals stock surging today? Investing.com",
           "vocab": []
         },
         "Advanced": {
-          "text": "MercadoLibre Stock Continues to Struggle. Here's How History Paves the Way for a Massive Rebound. The Motley Fool",
+          "text": "Why is Rhythm Pharmaceuticals stock surging today? Investing.com",
           "vocab": []
         }
       },
       "questions": [],
-      "id": "a36db1928fd",
+      "id": "adb5a069c39",
       "source": "\"stock market OR finance OR markets OR investing when:2d\" - Google News",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbm1NcXhYdXR4cnVkaVdFMHNoUDEtSXJ4eklPV0xpV2NlX3poTWRvNHpOWFBFeFRkR0M3eWpBb1pleFotenFKMzNkQ2ZxNTd0Q1FWcFFsS2o5MEZPcWo5djgySDc0cWtJc1hvVG1nazR3ZGJQd0hRNnZyUldTMTNQZnVpQ0RNNGNFcWtsbmJiMTBJU0paaUVUTk9jSEFCc3pwTFhyalBLdlprbmRwZmpXdUM0c0VhTktiUllFaUhxZjlfYm9KS2ZyTEUyMTZtSXAyWTRLTw?oc=5",
-      "published": "2026-12-13T18:06:02+09:00",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWldiT3RSaDJGVHRBQlB3b0hnNHgxQjV3ZVY0RkZHaVJaWWRSTkM3dTY2d1EzMy1jSURsbE80eUZmbXVCd3BSQW1OTncxbU9Lb09wdmRWV1A0WFZWQzNqaUdBTlV4bFpQV1pwekpOVkFZOFlvdGl1ZVJEWldDSnZjWW9Wd0VkNXZIaVNIR1Eyc0RTR1dMZUlfTVFwYTFURXd2eV9NTHowMmFJb2RQcDg4Zw?oc=5",
+      "published": "2026-12-14T18:43:49+09:00",
       "category": "finance",
       "category_title": "Finance"
     },
     {
-      "headline": "Jakob Bro Hosts Loveland Music Festival",
-      "excerpt": "Famous jazz musician Jakob Bro recently hosted the second and third days of the exciting Loveland Music Festival.",
+      "headline": "Parents, students push for separate music spaces at Sequim High School - Peninsula Daily News",
+      "excerpt": "Parents, students push for separate music spaces at Sequim High School Peninsula Daily News",
       "levels": {
         "Beginner": {
-          "text": "Music lovers had a great time this weekend. A famous jazz musician named Jakob Bro held a big music event. It was called the Loveland Music Festival. Many people came to listen to wonderful songs. This report talks about the second and third days of the festival. On these days, many talented artists played music on the stage. The sounds were very relaxing and beautiful. Fans sat together and enjoyed the wonderful atmosphere. Jakob Bro is well known for his special guitar playing. He invited other great musicians to join him. Everyone clapped and cheered for the performers. Music can bring people close together, and this festival did just that. The weather was nice, and the food stands were busy. Families and friends made happy memories. The event ended with a very quiet and sweet melody. People are already waiting for the next festival next year. It was truly a special weekend for everyone in the city who loves good music.",
-          "vocab": [
-            {
-              "word": "musician",
-              "definition": "a person who plays a musical instrument"
-            },
-            {
-              "word": "festival",
-              "definition": "a special day or period of celebration with events and performances"
-            },
-            {
-              "word": "stage",
-              "definition": "a raised floor where performers stand in a theater or hall"
-            },
-            {
-              "word": "audience",
-              "definition": "the people who sit and watch a performance"
-            },
-            {
-              "word": "melody",
-              "definition": "a sequence of single notes that is musically satisfying"
-            }
-          ]
+          "text": "Parents, students push for separate music spaces at Sequim High School Peninsula Daily News",
+          "vocab": []
         },
         "Intermediate": {
-          "text": "Music fans gathered for a wonderful weekend as the Loveland Music Festival continued with its second and third days. The popular event was organized by the well-known jazz guitarist and composer Jakob Bro. Known for his unique and atmospheric style of music, Bro brought together many talented artists to perform for enthusiastic crowds. Over the course of the two days, attendees enjoyed a wide variety of musical performances. The concerts took place in a beautiful setting that matched the calm and reflective mood of the music. Jakob Bro has spent many years creating his own special sound, which mixes modern jazz with traditional elements. Fans from different places traveled just to hear him and his guests play live. The atmosphere at the festival was warm and welcoming, allowing people to relax and fully appreciate the art. Musicians played instruments like the saxophone, drums, and bass, creating rich and beautiful harmonies. Many critics praised the choice of artists and the smooth organization of the event. As the final notes of the festival faded away, the happy audience gave the performers a long and loud round of applause. Events like the Loveland Music Festival show how much people love live music and how it can bring communities together. Organizers and fans alike are already looking forward to the next edition of this wonderful musical gathering.",
-          "vocab": [
-            {
-              "word": "composer",
-              "definition": "a person who writes music"
-            },
-            {
-              "word": "enthusiastic",
-              "definition": "showing intense and eager enjoyment or approval"
-            },
-            {
-              "word": "attendee",
-              "definition": "a person who attends a gathering or event"
-            },
-            {
-              "word": "reflective",
-              "definition": "relating to or characterized by deep thought or calm consideration"
-            },
-            {
-              "word": "harmony",
-              "definition": "the combination of simultaneously sounded musical notes to produce a pleasing effect"
-            },
-            {
-              "word": "critic",
-              "definition": "a person who expresses opinions about the merits of books or performances"
-            }
-          ]
+          "text": "Parents, students push for separate music spaces at Sequim High School Peninsula Daily News",
+          "vocab": []
         },
         "Advanced": {
-          "text": "The contemporary jazz world recently turned its attention toward Denmark as the Loveland Music Festival successfully concluded its second and third days of performances. Spearheaded by the acclaimed Danish jazz guitarist and composer Jakob Bro, the festival once again showcased his distinctive aesthetic, which marries sparse, atmospheric textures with deep melodic resonance. Bro, whose prolific career has included collaborations with numerous jazz legends, curated a lineup that captivated audiences with its profound artistic depth. Set against a backdrop conducive to contemplative listening, the weekend's events featured an array of stellar musicians who pushed the boundaries of modern improvised music. The performances on days two and three highlighted Bro's signature approach to composition—one that often strips away unnecessary ornamentation to focus on pure, evocative tone and collective interaction. Attendees experienced a masterclass in sonic restraint and nuance, as guitar lines blended seamlessly with subtle percussion and ambient instrumentation. Critics and dedicated jazz aficionados alike lauded the festival's meticulous organization and the exceptional caliber of the artists involved. Such gatherings not only underscore Jakob Bro's significant influence on contemporary European jazz but also demonstrate the enduring appeal of intimate, high-art musical experiences in a fast-paced world. As the final chords resonated through the venue, leaving a lingering sense of tranquility, it was evident that the festival had achieved its goal of fostering a deep connection between artists and listeners. The resounding success of the weekend secures the Loveland Music Festival's reputation as a vital cultural touchstone for connoisseurs of innovative, soul-stirring music.",
-          "vocab": [
-            {
-              "word": "spearheaded",
-              "definition": "led or initiated an attack or campaign, or in this context, organized an event"
-            },
-            {
-              "word": "aesthetic",
-              "definition": "a set of principles underlying and guiding the work of a particular artist or artistic movement"
-            },
-            {
-              "word": "prolific",
-              "definition": "producing much fruit or foliage or many works; highly productive"
-            },
-            {
-              "word": "conducive",
-              "definition": "making a certain situation or outcome likely or possible"
-            },
-            {
-              "word": "ornamentation",
-              "definition": "things added to something to provide decoration; embellishment"
-            },
-            {
-              "word": "aficionado",
-              "definition": "a person who is very knowledgeable and enthusiastic about an activity, subject, or genre"
-            },
-            {
-              "word": "touchstone",
-              "definition": "a standard or criterion by which something's quality or authenticity is measured"
-            }
-          ]
+          "text": "Parents, students push for separate music spaces at Sequim High School Peninsula Daily News",
+          "vocab": []
         }
       },
-      "questions": [
-        {
-          "q": "Who organized the Loveland Music Festival?",
-          "a": "Jakob Bro."
-        },
-        {
-          "q": "What musical genre is Jakob Bro primarily known for?",
-          "a": "Jazz."
-        }
-      ],
-      "id": "ac21494cac3",
+      "questions": [],
+      "id": "a1d511e1625",
       "source": "\"entertainment OR film OR music OR celebrity OR television when:2d\" - Google News",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPMEw2NUpNMXFjaXROQmpGODh2T2N6Ym9fSzlVdUlVVUJkc2Y2cjZSYndWZ2xqZjRCbF96T0RPRTVGODlzaVNpR1ZmM3V0ZTlGbzZOTGx6THgwTlExeDRweUJDOFdEQng0REc4RXNuZldRYmVrVkdaZ3NSc3JZeWpOLXRR?oc=5",
-      "published": "2026-12-13T18:16:32+09:00",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQY1ZTVEZKUGI3Q0hRWk5BUy1NSWhicTg1NTRvTGNzeFVjSFo0SEJRZndWeGw2Y1Q5UUZHczVteGJ0aTN2ZzBLR1l3S0Z4bkhmN3d4ZWw2bFI4aENMdFItVGpuckVsbEZDUDJCTWdnLVYxZDZMMElpMFBGdDZ6R0c0bl92S3BaSDhVakpKLVpOY3VieUZsTzdteUdVUk9ieHM2NHdURzBsWi1PZEkxbjJYRGs5bEd4czQ?oc=5",
+      "published": "2026-12-14T18:34:20+09:00",
       "category": "entertainment",
       "category_title": "Entertainment"
     },
     {
-      "headline": "Does the demise of TRNSMT mean the end of big music festivals in Scotland? - Yahoo",
-      "excerpt": "Does the demise of TRNSMT mean the end of big music festivals in Scotland? Yahoo",
+      "headline": "TV actor Lee Majors dies aged 87 as William Shatner pays tribute",
+      "excerpt": "Majors skyrocketed to fame in the 1960s to 1980s, with TV roles in The Fall Guy and The Six Million Dollar Man.",
       "levels": {
         "Beginner": {
-          "text": "Does the demise of TRNSMT mean the end of big music festivals in Scotland? Yahoo",
+          "text": "Majors skyrocketed to fame in the 1960s to 1980s, with TV roles in The Fall Guy and The Six Million Dollar Man.",
           "vocab": []
         },
         "Intermediate": {
-          "text": "Does the demise of TRNSMT mean the end of big music festivals in Scotland? Yahoo",
+          "text": "Majors skyrocketed to fame in the 1960s to 1980s, with TV roles in The Fall Guy and The Six Million Dollar Man.",
           "vocab": []
         },
         "Advanced": {
-          "text": "Does the demise of TRNSMT mean the end of big music festivals in Scotland? Yahoo",
+          "text": "Majors skyrocketed to fame in the 1960s to 1980s, with TV roles in The Fall Guy and The Six Million Dollar Man.",
           "vocab": []
         }
       },
       "questions": [],
-      "id": "ac73f0e689d",
-      "source": "\"entertainment OR film OR music OR celebrity OR television when:2d\" - Google News",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRUFQTXpBVXF5LURTTlpiM1Q0SjhlWlEyVWRIdEpEdi00aTA3SDQ3VmQzLWtRd3RVVlcwXzlwbEt5MjBVRTVNYVgxSTExT3VKWmdzREdaYVcweDdSMTFEdmEtYUJYUEVydVkwOFZqQzVGa2Eta3R5QmttanIwNVlZOG51Mm9JS2tOZFBzcV9CazZWSEtRa210cDhmNkZ3SmlJSnBPekt3?oc=5",
-      "published": "2026-12-13T17:59:11+09:00",
+      "id": "aaa883f8a09",
+      "source": "BBC News",
+      "link": "https://www.bbc.co.uk/news/articles/cqx2wzne0v47o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-14T18:29:25+09:00",
       "category": "entertainment",
       "category_title": "Entertainment"
     }
