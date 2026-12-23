@@ -1,8 +1,8 @@
 {
   "available": true,
   "gemini": {
-    "ok": 19,
-    "fail": 11,
+    "ok": 23,
+    "fail": 7,
     "last_error": "HTTP 503"
   }
 }
